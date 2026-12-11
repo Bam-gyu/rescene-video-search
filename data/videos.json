@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T00:48:31Z",
+ "updatedAt": "2026-12-11T03:18:46Z",
  "long": [
   {
    "id": "58SBYuq6wng",
@@ -7,7 +7,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-09T11:00:02Z",
-   "views": 323422,
+   "views": 419023,
    "thumbnail": "https://i.ytimg.com/vi/58SBYuq6wng/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -17,7 +17,7 @@
    "channelId": "UCpBlDSUyOpP1WqWVJxZpGLg",
    "channelTitle": "멜론 Melon",
    "publishedAt": "2026-12-09T08:00:30Z",
-   "views": 110050,
+   "views": 119243,
    "thumbnail": "https://i.ytimg.com/vi/yA0pNb-QqY8/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -27,7 +27,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-08T14:29:44Z",
-   "views": 2094829,
+   "views": 2122844,
    "thumbnail": "https://i.ytimg.com/vi/nZODjoaUW3Y/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -37,7 +37,7 @@
    "channelId": "UCbD8EppRX3ZwJSou-TVo90A",
    "channelTitle": "Mnet K-POP",
    "publishedAt": "2026-12-08T08:06:16Z",
-   "views": 57595,
+   "views": 65060,
    "thumbnail": "https://i.ytimg.com/vi/biFqFHsuFEo/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -47,9 +47,19 @@
    "channelId": "UCynSOK9S5HuUlrbpkiYgm5Q",
    "channelTitle": "iMBC연예",
    "publishedAt": "2026-12-08T02:26:39Z",
-   "views": 76872,
+   "views": 77484,
    "thumbnail": "https://i.ytimg.com/vi/aqEiQChbSjI/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
+  },
+  {
+   "id": "xLqMGXmkogg",
+   "title": "대만 62만 시사방송·후지TV까지 콕 집은 리센느 미나미! 14살 한국행부터 MBC 사상 최초 외국인 MC까지 5년 대역전",
+   "channelId": "UCPHv5-lC-lYx8kmHvGrECPg",
+   "channelTitle": "케이로그",
+   "publishedAt": "2026-12-08T02:04:17Z",
+   "views": 99081,
+   "thumbnail": "https://i.ytimg.com/vi/xLqMGXmkogg/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "hlmxFEA6vLg",
@@ -57,7 +67,7 @@
    "channelId": "UCLvr2wWFLKlESUdj9M-vH1A",
    "channelTitle": "탄픽",
    "publishedAt": "2026-12-07T23:30:11Z",
-   "views": 131225,
+   "views": 140545,
    "thumbnail": "https://i.ytimg.com/vi/hlmxFEA6vLg/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -67,7 +77,7 @@
    "channelId": "UCY9QGuU9mBLBp_OCRNKeVSw",
    "channelTitle": "K-POPIT 케이팝잇",
    "publishedAt": "2026-12-07T12:39:37Z",
-   "views": 109767,
+   "views": 109925,
    "thumbnail": "https://i.ytimg.com/vi/uaz4WVRTZ9o/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -77,7 +87,7 @@
    "channelId": "UC1HWc_zvrY3WQdOAPiAMsFA",
    "channelTitle": "Mnet Plus",
    "publishedAt": "2026-12-07T09:00:03Z",
-   "views": 146762,
+   "views": 152394,
    "thumbnail": "https://i.ytimg.com/vi/Mxw5ADZlZ3g/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -87,7 +97,7 @@
    "channelId": "UCynSOK9S5HuUlrbpkiYgm5Q",
    "channelTitle": "iMBC연예",
    "publishedAt": "2026-12-07T04:27:41Z",
-   "views": 110918,
+   "views": 113206,
    "thumbnail": "https://i.ytimg.com/vi/Ybo0iPMqrTo/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -97,7 +107,7 @@
    "channelId": "UCIYOI59PWwwOtsXmTnLOp_w",
    "channelTitle": "ASIA ARTIST AWARDS 스타뉴스",
    "publishedAt": "2026-12-07T00:09:32Z",
-   "views": 138022,
+   "views": 171255,
    "thumbnail": "https://i.ytimg.com/vi/dbQGP_dLOBI/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -107,9 +117,29 @@
    "channelId": "UCtmqiS_54E4CgpEt9pNX9Rw",
    "channelTitle": "스타뉴스 STARNEWS",
    "publishedAt": "2026-12-06T17:46:27Z",
-   "views": 635279,
+   "views": 657438,
    "thumbnail": "https://i.ytimg.com/vi/TJibb13--l8/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
+  },
+  {
+   "id": "KPYBN2fMYu4",
+   "title": "결국 서사의 끝 선언한 리센느 원이와 PD… 욕먹던 새벽 미나미가 달려간 뒤 MAMA에서 벌어진 소름 돋는 기적",
+   "channelId": "UCLvr2wWFLKlESUdj9M-vH1A",
+   "channelTitle": "탄픽",
+   "publishedAt": "2026-12-06T13:45:26Z",
+   "views": 50900,
+   "thumbnail": "https://i.ytimg.com/vi/KPYBN2fMYu4/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "J97OxFKtjNA",
+   "title": "리센느 Rescene - Bloom+With @ AAA2026 Asia Artist Awards 아시아 아티스트 어워즈",
+   "channelId": "UCqpJKjsoW7KjO0srb1JXnSA",
+   "channelTitle": "Asia-TV K-POP Live [Vod]",
+   "publishedAt": "2026-12-06T12:58:01Z",
+   "views": 94440,
+   "thumbnail": "https://i.ytimg.com/vi/J97OxFKtjNA/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "H_lZ8BkjO4k",
@@ -117,7 +147,7 @@
    "channelId": "UCAv37z2d8QaJNnnjdx2i6kA",
    "channelTitle": "플러티 [FLIRTY]",
    "publishedAt": "2026-12-06T12:14:06Z",
-   "views": 139076,
+   "views": 172928,
    "thumbnail": "https://i.ytimg.com/vi/H_lZ8BkjO4k/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -127,7 +157,7 @@
    "channelId": "UCQyxOz9CAWelhRbXYdKaWqA",
    "channelTitle": "스타뉴스 STARPLUS",
    "publishedAt": "2026-12-06T08:37:22Z",
-   "views": 101265,
+   "views": 101481,
    "thumbnail": "https://i.ytimg.com/vi/QLz9QHTeToA/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -137,7 +167,7 @@
    "channelId": "UCOX1uTzC5U4eSw9h96016Xg",
    "channelTitle": "Ninnnnng",
    "publishedAt": "2026-12-05T16:37:35Z",
-   "views": 69843,
+   "views": 70450,
    "thumbnail": "https://i.ytimg.com/vi/LlYfMwGkP8M/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -147,7 +177,7 @@
    "channelId": "UCtmqiS_54E4CgpEt9pNX9Rw",
    "channelTitle": "스타뉴스 STARNEWS",
    "publishedAt": "2026-12-05T11:21:41Z",
-   "views": 1495877,
+   "views": 1600668,
    "thumbnail": "https://i.ytimg.com/vi/ckSTHeNK35E/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -157,7 +187,7 @@
    "channelId": "UCQyxOz9CAWelhRbXYdKaWqA",
    "channelTitle": "스타뉴스 STARPLUS",
    "publishedAt": "2026-12-05T08:44:58Z",
-   "views": 184720,
+   "views": 185222,
    "thumbnail": "https://i.ytimg.com/vi/tGgBVCBBWtg/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -167,7 +197,7 @@
    "channelId": "UCPHv5-lC-lYx8kmHvGrECPg",
    "channelTitle": "케이로그",
    "publishedAt": "2026-12-05T08:32:48Z",
-   "views": 117483,
+   "views": 118042,
    "thumbnail": "https://i.ytimg.com/vi/St1-VWXUGBc/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -177,7 +207,7 @@
    "channelId": "UCYvzLTVqie8QLVwTeQa6WxQ",
    "channelTitle": "tec9 cam",
    "publishedAt": "2026-12-05T05:14:23Z",
-   "views": 54947,
+   "views": 54979,
    "thumbnail": "https://i.ytimg.com/vi/thjLUl2AXR0/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -187,7 +217,7 @@
    "channelId": "UCTvDA4HjUraby5HIHxRJD4A",
    "channelTitle": "동화약품(DongWha Pharm)",
    "publishedAt": "2026-12-05T02:56:32Z",
-   "views": 561960,
+   "views": 827818,
    "thumbnail": "https://i.ytimg.com/vi/vXfHGe5_cvE/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -197,7 +227,7 @@
    "channelId": "UCIaNLafC0_RidlGHiaJUDSg",
    "channelTitle": "지구소",
    "publishedAt": "2026-12-04T09:00:01Z",
-   "views": 60654,
+   "views": 70670,
    "thumbnail": "https://i.ytimg.com/vi/fRAdz436dDI/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -207,7 +237,7 @@
    "channelId": "UCynSOK9S5HuUlrbpkiYgm5Q",
    "channelTitle": "iMBC연예",
    "publishedAt": "2026-12-04T08:00:20Z",
-   "views": 129443,
+   "views": 129923,
    "thumbnail": "https://i.ytimg.com/vi/iLcRnrLEKd4/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -217,81 +247,141 @@
    "channelId": "UC3-7HmxrQGl_j4ehjkkJm3g",
    "channelTitle": "썰줍냥",
    "publishedAt": "2026-12-04T04:45:10Z",
-   "views": 54702,
+   "views": 69584,
    "thumbnail": "https://i.ytimg.com/vi/RYoPJuuqUtA/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
-  },
-  {
-   "id": "kRFYJJrmHIc",
-   "title": "리센느 'AAA2026 기대하세요!' [STARPIC] RESCENE Arrival at Kaohsiung Airport 20261203",
-   "channelId": "UCQyxOz9CAWelhRbXYdKaWqA",
-   "channelTitle": "스타뉴스 STARPLUS",
-   "publishedAt": "2026-12-03T13:38:32Z",
-   "views": 187860,
-   "thumbnail": "https://i.ytimg.com/vi/kRFYJJrmHIc/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "LE9uSfzVJp8",
-   "title": "RESCENE (리센느) ‘PULSE’ Showcase Behind",
-   "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
-   "channelTitle": "RESCENE",
-   "publishedAt": "2026-12-03T11:00:38Z",
-   "views": 391665,
-   "thumbnail": "https://i.ytimg.com/vi/LE9uSfzVJp8/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "88rwuxsJbPQ",
-   "title": "🎤 Season2 EP.7 #TWS | 명문高 코스의 완성이자 자존심, 코노벨🔔〰︎︎ ♪ RESCENE高 VS TWS高의 高퀄리티 승부📚 #UP코노2",
-   "channelId": "UCS_hnpJLQTvBkqALgapi_4g",
-   "channelTitle": "SBSKPOP X INKIGAYO",
-   "publishedAt": "2026-12-03T10:00:07Z",
-   "views": 337744,
-   "thumbnail": "https://i.ytimg.com/vi/88rwuxsJbPQ/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "Twg6ydyEBb4",
-   "title": "리센느, \"2026 아시아 아티스트 어워즈 출국\"ㅣRESCENE, \"Departing for 2026 AAA\" [공항]",
-   "channelId": "UC1reoal0esOCQkomB97e9wQ",
-   "channelTitle": "디스패치 / Dispatch",
-   "publishedAt": "2026-12-03T02:57:06Z",
-   "views": 103070,
-   "thumbnail": "https://i.ytimg.com/vi/Twg6ydyEBb4/mqdefault.jpg",
-   "listedAt": "2026-12-03T12:30:39Z"
-  },
-  {
-   "id": "uOD-Um3jsLU",
-   "title": "리센느, ‘AAA 2026’ 인천국제공항 출국✈️’RESCENE’ ICN Airport Departure 2026.12.3 Newsen",
-   "channelId": "UCkPp7PMd1sOcsJCq8_3-1fw",
-   "channelTitle": "뉴스엔·Newsen",
-   "publishedAt": "2026-12-03T02:43:03Z",
-   "views": 102613,
-   "thumbnail": "https://i.ytimg.com/vi/uOD-Um3jsLU/mqdefault.jpg",
-   "listedAt": "2026-12-03T12:30:39Z"
-  },
-  {
-   "id": "uv6QTWcCHj0",
-   "title": "[LIVE] 리센느, \"2026 아시아 아티스트 어워즈 출국\"ㅣRESCENE, \"Departing for 2026 AAA\" [공항]",
-   "channelId": "UC1reoal0esOCQkomB97e9wQ",
-   "channelTitle": "디스패치 / Dispatch",
-   "publishedAt": "2026-12-03T02:26:15Z",
-   "views": 119575,
-   "thumbnail": "https://i.ytimg.com/vi/uv6QTWcCHj0/mqdefault.jpg",
-   "listedAt": "2026-12-03T12:30:39Z"
   }
  ],
  "shorts": [
+  {
+   "id": "hPJZIP1EqGA",
+   "title": "#유나 선배님과 LOVE ATTACK 💘@ITZY",
+   "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
+   "channelTitle": "RESCENE",
+   "publishedAt": "2026-12-10T08:00:22Z",
+   "views": 371780,
+   "thumbnail": "https://i.ytimg.com/vi/hPJZIP1EqGA/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "_Kcdtsh_w3Q",
+   "title": "리센느 원이가 콘푸로스트 세로로 뜯은 리브보고 한 말",
+   "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
+   "channelTitle": "돌픽갤러리",
+   "publishedAt": "2026-12-10T06:53:23Z",
+   "views": 454904,
+   "thumbnail": "https://i.ytimg.com/vi/_Kcdtsh_w3Q/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "MRrxmJ7JVa8",
+   "title": "데뷔하고 엄마가 한 명 더 생겼다는 제나 #원이 #제나 #메이 #리브  #미나미#rescene #안원잘부 #리센느",
+   "channelId": "UCg0WWzQpE6-dQ43smwUrMPg",
+   "channelTitle": "IDOLCATCHUP",
+   "publishedAt": "2026-12-10T06:40:21Z",
+   "views": 237954,
+   "thumbnail": "https://i.ytimg.com/vi/MRrxmJ7JVa8/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "d0Nl6i4LEWU",
+   "title": "유럽 일정 취소된 리센느 근황",
+   "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
+   "channelTitle": "짤잉 Zzal ing",
+   "publishedAt": "2026-12-10T06:09:33Z",
+   "views": 575891,
+   "thumbnail": "https://i.ytimg.com/vi/d0Nl6i4LEWU/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "e1VIEZOqULI",
+   "title": "리센느보다 꾸대표가 먼저 키우던 모자브랜드 메르몽?",
+   "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
+   "channelTitle": "돌픽갤러리",
+   "publishedAt": "2026-12-10T05:10:51Z",
+   "views": 864498,
+   "thumbnail": "https://i.ytimg.com/vi/e1VIEZOqULI/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "-PBaAE4cmB0",
+   "title": "With BABY ANGEL #MINAMI 👼🪽#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #RESCENE #리센느 #미나미",
+   "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+   "channelTitle": "TWICE",
+   "publishedAt": "2026-12-10T05:00:03Z",
+   "views": 274704,
+   "thumbnail": "https://i.ytimg.com/vi/-PBaAE4cmB0/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "PT1JPqqsogM",
+   "title": "돈방석에 앉게 될 예정이라는 리센느 소속사 상황",
+   "channelId": "UC_QqI907Oo0KZtqHDnAeaIA",
+   "channelTitle": "커피우유1505",
+   "publishedAt": "2026-12-10T04:02:33Z",
+   "views": 222828,
+   "thumbnail": "https://i.ytimg.com/vi/PT1JPqqsogM/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "GU1_HeutjJs",
+   "title": "처음엔 점잖았는데 리센느 쌩라이브 보고 돌변한 MC 모습 ㅋㅋ #리센느 #RESCENE #리센느행사",
+   "channelId": "UCmiG6R2scqDEic3UIIcZshg",
+   "channelTitle": "스타도슨트",
+   "publishedAt": "2026-12-10T03:00:24Z",
+   "views": 307509,
+   "thumbnail": "https://i.ytimg.com/vi/GU1_HeutjJs/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "abQDx6lwnPU",
+   "title": "칭찬 못 받아서 입 댓발 나온 까엉이 #리센느",
+   "channelId": "UC2P1nfaBfV_FU_p7BNk11Bw",
+   "channelTitle": "리센느를좋아하세요?",
+   "publishedAt": "2026-12-09T21:48:08Z",
+   "views": 1648610,
+   "thumbnail": "https://i.ytimg.com/vi/abQDx6lwnPU/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "8Kege1xM4FA",
+   "title": "회사 송년회에서 단체 떼창이?! 시총 350조 기업 뒤집은 리센느",
+   "channelId": "UChaomp86Fc-vtf5DmqgRX5Q",
+   "channelTitle": "쎈둥이",
+   "publishedAt": "2026-12-09T16:35:53Z",
+   "views": 207065,
+   "thumbnail": "https://i.ytimg.com/vi/8Kege1xM4FA/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "6YETlCvFxKI",
+   "title": "천재설이 나돈다는 리센느 리브",
+   "channelId": "UCHEalDKdPJZoTzl4z0M2HYw",
+   "channelTitle": "킥찹",
+   "publishedAt": "2026-12-09T14:10:30Z",
+   "views": 228785,
+   "thumbnail": "https://i.ytimg.com/vi/6YETlCvFxKI/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
   {
    "id": "g6EB1DxE4MI",
    "title": "하이디라오에서 리센느 자만추ㅋ #rescene #리센느 #제나 #원이",
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-09T13:16:59Z",
-   "views": 203993,
+   "views": 256090,
    "thumbnail": "https://i.ytimg.com/vi/g6EB1DxE4MI/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
+  },
+  {
+   "id": "DN6PLXPkZR8",
+   "title": "엠넷이 리센느를 아껴둔 진짜 이유ㄷㄷ #리센느 #미나미 #제나 #원이 #메이 #리브",
+   "channelId": "UC9U1j7vjnlkCZKzd2FRz8fQ",
+   "channelTitle": "아수 Asoo",
+   "publishedAt": "2026-12-09T12:14:43Z",
+   "views": 341526,
+   "thumbnail": "https://i.ytimg.com/vi/DN6PLXPkZR8/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "Z8UUTM2AqTY",
@@ -299,9 +389,19 @@
    "channelId": "UC-C8Repp9DykQq0qpe3BOVQ",
    "channelTitle": "꾸센느",
    "publishedAt": "2026-12-09T12:07:23Z",
-   "views": 394373,
+   "views": 1054613,
    "thumbnail": "https://i.ytimg.com/vi/Z8UUTM2AqTY/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
+  },
+  {
+   "id": "Wh0vmtBhjGY",
+   "title": "장원영만 보던 원이 결국 ㄷㄷㄷ#리센느#장원영#원이#아이브",
+   "channelId": "UCotlTbxzgak9v4EYEcBtzlg",
+   "channelTitle": "스타최고",
+   "publishedAt": "2026-12-09T11:47:45Z",
+   "views": 871922,
+   "thumbnail": "https://i.ytimg.com/vi/Wh0vmtBhjGY/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "HA-adJR7ujQ",
@@ -309,9 +409,49 @@
    "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
    "channelTitle": "아이돌zip",
    "publishedAt": "2026-12-09T11:45:23Z",
-   "views": 442250,
+   "views": 747277,
    "thumbnail": "https://i.ytimg.com/vi/HA-adJR7ujQ/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
+  },
+  {
+   "id": "QP7aqVfjGJ0",
+   "title": "여돌들의 외모비하 악플 대처법",
+   "channelId": "UCzlUp5Is5pfXw49fij3_Q5A",
+   "channelTitle": "케이팝오이시",
+   "publishedAt": "2026-12-09T11:40:42Z",
+   "views": 544047,
+   "thumbnail": "https://i.ytimg.com/vi/QP7aqVfjGJ0/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "yjYE_6fN9rQ",
+   "title": "애교부리는 원이 #rescene #리센느",
+   "channelId": "UCDuDnnq7OzQ-84kbgjZNLEw",
+   "channelTitle": "잔채류",
+   "publishedAt": "2026-12-09T10:30:19Z",
+   "views": 203332,
+   "thumbnail": "https://i.ytimg.com/vi/yjYE_6fN9rQ/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "A70Yepo5zik",
+   "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #TAEHYUN 선배님@TXT_bighit",
+   "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
+   "channelTitle": "RESCENE",
+   "publishedAt": "2026-12-09T08:00:29Z",
+   "views": 216383,
+   "thumbnail": "https://i.ytimg.com/vi/A70Yepo5zik/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "aRh9i8ZD6x8",
+   "title": "윤경호 배우님한테 취향 저격 당한 리센느 #리센느 #rescene #원이 #리브 #메이",
+   "channelId": "UCVtjz25XwdvocO4OZ9-H73Q",
+   "channelTitle": "RE:센느컷",
+   "publishedAt": "2026-12-09T07:53:29Z",
+   "views": 228915,
+   "thumbnail": "https://i.ytimg.com/vi/aRh9i8ZD6x8/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "cX3eRXa0hlU",
@@ -319,7 +459,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-09T07:00:38Z",
-   "views": 235641,
+   "views": 300642,
    "thumbnail": "https://i.ytimg.com/vi/cX3eRXa0hlU/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -329,9 +469,19 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-09T06:23:01Z",
-   "views": 228860,
+   "views": 386211,
    "thumbnail": "https://i.ytimg.com/vi/IorlH3jwZjY/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
+  },
+  {
+   "id": "wGxAPq2Y5g0",
+   "title": "전용 브금이 괜히 생긴게 아닌 메이 #메이 #리브 #제나 #미나미 #원이#rescene #안원잘부 #리센느",
+   "channelId": "UCg0WWzQpE6-dQ43smwUrMPg",
+   "channelTitle": "IDOLCATCHUP",
+   "publishedAt": "2026-12-09T06:20:34Z",
+   "views": 327618,
+   "thumbnail": "https://i.ytimg.com/vi/wGxAPq2Y5g0/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "3A3PWhhcskQ",
@@ -339,7 +489,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-09T06:00:22Z",
-   "views": 473524,
+   "views": 643959,
    "thumbnail": "https://i.ytimg.com/vi/3A3PWhhcskQ/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -349,9 +499,19 @@
    "channelId": "UCotlTbxzgak9v4EYEcBtzlg",
    "channelTitle": "스타최고",
    "publishedAt": "2026-12-09T05:21:30Z",
-   "views": 352479,
+   "views": 658814,
    "thumbnail": "https://i.ytimg.com/vi/4ZR6heUW5Ic/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
+  },
+  {
+   "id": "wBzJ8eJpIEA",
+   "title": "팬 한 명이 든 유행어 판, 하나씩 받아 준 리센느",
+   "channelId": "UCR8qSV6Bi8iXQsFrTlrUi_w",
+   "channelTitle": "어쩐지 아이돌",
+   "publishedAt": "2026-12-09T05:00:24Z",
+   "views": 684250,
+   "thumbnail": "https://i.ytimg.com/vi/wBzJ8eJpIEA/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "wKOw4Vce1Aw",
@@ -359,7 +519,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-09T03:06:08Z",
-   "views": 315533,
+   "views": 399584,
    "thumbnail": "https://i.ytimg.com/vi/wKOw4Vce1Aw/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -369,9 +529,49 @@
    "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
    "channelTitle": "리센느상사",
    "publishedAt": "2026-12-09T03:00:26Z",
-   "views": 491824,
+   "views": 678192,
    "thumbnail": "https://i.ytimg.com/vi/16nNmmw2ELU/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
+  },
+  {
+   "id": "z3Z6qc6bRAw",
+   "title": "유행어 따라해주는 리센느ㅋㅋ #리센느",
+   "channelId": "UC5D79x72IRhSg5nITgiK8Zg",
+   "channelTitle": "리마인드",
+   "publishedAt": "2026-12-09T03:00:11Z",
+   "views": 251384,
+   "thumbnail": "https://i.ytimg.com/vi/z3Z6qc6bRAw/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "TKbyfTGlH54",
+   "title": "리허설 소감 메이  #rescene #리센느",
+   "channelId": "UCDuDnnq7OzQ-84kbgjZNLEw",
+   "channelTitle": "잔채류",
+   "publishedAt": "2026-12-08T21:30:37Z",
+   "views": 210532,
+   "thumbnail": "https://i.ytimg.com/vi/TKbyfTGlH54/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "Z71vcbdhwao",
+   "title": "15년생이 몇살이에요?  #RESCENE #리센느",
+   "channelId": "UCZJ-pp4DEcdTAj2VrsOooJw",
+   "channelTitle": "리센느어택",
+   "publishedAt": "2026-12-08T15:36:12Z",
+   "views": 287476,
+   "thumbnail": "https://i.ytimg.com/vi/Z71vcbdhwao/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "y7TnyXyFJ0g",
+   "title": "현시점 어떤 회사도 부럽지 않은 회사의 복지 ㄷㄷ #리센느",
+   "channelId": "UCVnTLCYzZKmMwG5NFJAtvlQ",
+   "channelTitle": "globalmoviestar",
+   "publishedAt": "2026-12-08T15:30:10Z",
+   "views": 211639,
+   "thumbnail": "https://i.ytimg.com/vi/y7TnyXyFJ0g/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "2BeK7mapyFw",
@@ -379,7 +579,7 @@
    "channelId": "UCZJ-pp4DEcdTAj2VrsOooJw",
    "channelTitle": "리센느어택",
    "publishedAt": "2026-12-08T15:14:21Z",
-   "views": 346233,
+   "views": 407719,
    "thumbnail": "https://i.ytimg.com/vi/2BeK7mapyFw/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -389,7 +589,7 @@
    "channelId": "UCgXWXEYVRAP8eqpn11cqPiw",
    "channelTitle": "익숙한 데자뷰",
    "publishedAt": "2026-12-08T14:48:21Z",
-   "views": 427684,
+   "views": 433253,
    "thumbnail": "https://i.ytimg.com/vi/2d9zJ1LFY8I/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -399,7 +599,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-08T13:09:26Z",
-   "views": 718388,
+   "views": 806893,
    "thumbnail": "https://i.ytimg.com/vi/vFKysrxZTGE/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -409,7 +609,7 @@
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-08T11:28:00Z",
-   "views": 292590,
+   "views": 300321,
    "thumbnail": "https://i.ytimg.com/vi/wu36Giqhc2k/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -419,7 +619,7 @@
    "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
    "channelTitle": "숏마니아",
    "publishedAt": "2026-12-08T10:46:27Z",
-   "views": 872819,
+   "views": 960116,
    "thumbnail": "https://i.ytimg.com/vi/uvHw-CE6L_4/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -429,7 +629,7 @@
    "channelId": "UCdY3f6JZgc42aBqZvo5zGSA",
    "channelTitle": "쥐각ㄴㄴ",
    "publishedAt": "2026-12-08T10:05:24Z",
-   "views": 306035,
+   "views": 565153,
    "thumbnail": "https://i.ytimg.com/vi/8MOGL06wPJo/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -439,7 +639,7 @@
    "channelId": "UC5D79x72IRhSg5nITgiK8Zg",
    "channelTitle": "리마인드",
    "publishedAt": "2026-12-08T10:04:31Z",
-   "views": 1259064,
+   "views": 1419189,
    "thumbnail": "https://i.ytimg.com/vi/_CtkOc5pC2Q/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -449,7 +649,7 @@
    "channelId": "UCkrDEGNM3mqZXHk2MfnOjMw",
    "channelTitle": "YENA(최예나)",
    "publishedAt": "2026-12-08T09:59:11Z",
-   "views": 373460,
+   "views": 450091,
    "thumbnail": "https://i.ytimg.com/vi/z6npJece6Qw/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -459,7 +659,7 @@
    "channelId": "UCw9rzN27eKFf1xiRHMymunA",
    "channelTitle": "RESCENE log 리센느 로그",
    "publishedAt": "2026-12-08T09:08:24Z",
-   "views": 252494,
+   "views": 270129,
    "thumbnail": "https://i.ytimg.com/vi/kRL5DkoCNcY/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -469,7 +669,7 @@
    "channelId": "UCvAOMFrTckyQH4OyrCKUsyg",
    "channelTitle": "이모최애",
    "publishedAt": "2026-12-08T08:55:12Z",
-   "views": 266723,
+   "views": 403886,
    "thumbnail": "https://i.ytimg.com/vi/72EW62ebOlk/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -479,7 +679,7 @@
    "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
    "channelTitle": "리센느상사",
    "publishedAt": "2026-12-08T08:00:27Z",
-   "views": 543238,
+   "views": 605191,
    "thumbnail": "https://i.ytimg.com/vi/hvNIGeWRCxs/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -489,7 +689,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-08T08:00:04Z",
-   "views": 819091,
+   "views": 859717,
    "thumbnail": "https://i.ytimg.com/vi/KDNx-drjXfs/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -499,7 +699,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-08T07:00:13Z",
-   "views": 361554,
+   "views": 382931,
    "thumbnail": "https://i.ytimg.com/vi/Kf0VZlp7Mg4/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -509,7 +709,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-08T06:09:01Z",
-   "views": 991474,
+   "views": 1054649,
    "thumbnail": "https://i.ytimg.com/vi/nNIxzKfRKWk/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -519,7 +719,7 @@
    "channelId": "UC_elYnx9IkQPOhsiCPUKp3g",
    "channelTitle": "까엉인데욥",
    "publishedAt": "2026-12-08T06:05:30Z",
-   "views": 518956,
+   "views": 751016,
    "thumbnail": "https://i.ytimg.com/vi/eIK9ORKVsxw/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -529,9 +729,39 @@
    "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
    "channelTitle": "짤잉 Zzal ing",
    "publishedAt": "2026-12-08T03:37:55Z",
-   "views": 1637980,
+   "views": 1708596,
    "thumbnail": "https://i.ytimg.com/vi/dwlF6oU1ZOU/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
+  },
+  {
+   "id": "wrOC3Eb3Q1Y",
+   "title": "위촉식 생중계 2시간째, 리센느 제나가 꺼낸 필살기",
+   "channelId": "UC-uizXxsbDmFGS5i4Pq_Vrg",
+   "channelTitle": "오늘의리센느",
+   "publishedAt": "2026-12-08T03:00:10Z",
+   "views": 259353,
+   "thumbnail": "https://i.ytimg.com/vi/wrOC3Eb3Q1Y/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "9nGyPGgURVY",
+   "title": "기묘한 이사 이야기 #리센느",
+   "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
+   "channelTitle": "리센느상사",
+   "publishedAt": "2026-12-08T03:00:05Z",
+   "views": 218841,
+   "thumbnail": "https://i.ytimg.com/vi/9nGyPGgURVY/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
+  },
+  {
+   "id": "wQTao9PNOD0",
+   "title": "리센느 입국 현장에서 가장 아이돌스러웠던 사람",
+   "channelId": "UCNCAAain-SdEBg4b-g5W1KA",
+   "channelTitle": "피코 라이브",
+   "publishedAt": "2026-12-08T02:46:40Z",
+   "views": 204151,
+   "thumbnail": "https://i.ytimg.com/vi/wQTao9PNOD0/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "JGAq6cXadTI",
@@ -539,9 +769,19 @@
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-08T02:05:12Z",
-   "views": 232763,
+   "views": 234635,
    "thumbnail": "https://i.ytimg.com/vi/JGAq6cXadTI/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
+  },
+  {
+   "id": "xEze0u8y5Xc",
+   "title": "경주 거제 출신 리센느한테 영화관 백화점 있냐고 물어본 결과ㅋㅋ",
+   "channelId": "UCrQrPn1hwrFeW0d02J-_TiA",
+   "channelTitle": "리트와메트는그립감이좋다",
+   "publishedAt": "2026-12-08T01:00:37Z",
+   "views": 385908,
+   "thumbnail": "https://i.ytimg.com/vi/xEze0u8y5Xc/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "qJwoTOnz8QY",
@@ -549,7 +789,7 @@
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-08T00:52:25Z",
-   "views": 326699,
+   "views": 333654,
    "thumbnail": "https://i.ytimg.com/vi/qJwoTOnz8QY/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -559,7 +799,7 @@
    "channelId": "UC94AtgHV117riLPuLFzGRAw",
    "channelTitle": "케이팝있쥬?",
    "publishedAt": "2026-12-07T18:15:57Z",
-   "views": 7747150,
+   "views": 8652148,
    "thumbnail": "https://i.ytimg.com/vi/tDnDG8hrIaU/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -569,7 +809,7 @@
    "channelId": "UCpbWtEo40DkbcQX6XDdn8AQ",
    "channelTitle": "부리부리김까엉",
    "publishedAt": "2026-12-07T16:52:42Z",
-   "views": 236171,
+   "views": 328624,
    "thumbnail": "https://i.ytimg.com/vi/Jn9UvKtihf0/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -579,9 +819,19 @@
    "channelId": "UCmiG6R2scqDEic3UIIcZshg",
    "channelTitle": "스타도슨트",
    "publishedAt": "2026-12-07T15:53:21Z",
-   "views": 278545,
+   "views": 280791,
    "thumbnail": "https://i.ytimg.com/vi/WRkxjvy0_Vo/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
+  },
+  {
+   "id": "h4C3kOKhDWc",
+   "title": "리센느 멤버들 깨우는 순서에 숨겨진 원이의 배려심!!",
+   "channelId": "UCAh_fFiyVsCciCdf_jHd35w",
+   "channelTitle": "좀보소",
+   "publishedAt": "2026-12-07T13:50:46Z",
+   "views": 219474,
+   "thumbnail": "https://i.ytimg.com/vi/h4C3kOKhDWc/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "2Cr-L68Yp78",
@@ -589,7 +839,7 @@
    "channelId": "UCtuvdF8hRgj9jMG3nXouOnw",
    "channelTitle": "리센느입니다",
    "publishedAt": "2026-12-07T13:15:04Z",
-   "views": 215367,
+   "views": 217478,
    "thumbnail": "https://i.ytimg.com/vi/2Cr-L68Yp78/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -599,7 +849,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-07T12:55:09Z",
-   "views": 278881,
+   "views": 285421,
    "thumbnail": "https://i.ytimg.com/vi/h3K5mzeQ3XE/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -609,7 +859,7 @@
    "channelId": "UCmeibYrEVghuR931WurRpBw",
    "channelTitle": "핫큐",
    "publishedAt": "2026-12-07T12:15:27Z",
-   "views": 453492,
+   "views": 483528,
    "thumbnail": "https://i.ytimg.com/vi/lxhz5VHdFpk/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -619,7 +869,7 @@
    "channelId": "UCO78BQwAIG-pEfhgJEt-VRQ",
    "channelTitle": "뽀구미",
    "publishedAt": "2026-12-07T12:00:28Z",
-   "views": 256970,
+   "views": 288608,
    "thumbnail": "https://i.ytimg.com/vi/UXMaRZE0Nl8/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -629,7 +879,7 @@
    "channelId": "UCZJ-pp4DEcdTAj2VrsOooJw",
    "channelTitle": "리센느어택",
    "publishedAt": "2026-12-07T11:34:30Z",
-   "views": 398044,
+   "views": 399793,
    "thumbnail": "https://i.ytimg.com/vi/0RwCQdhQdKY/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -639,7 +889,7 @@
    "channelId": "UCVtjz25XwdvocO4OZ9-H73Q",
    "channelTitle": "RE:센느컷",
    "publishedAt": "2026-12-07T11:01:48Z",
-   "views": 682132,
+   "views": 731651,
    "thumbnail": "https://i.ytimg.com/vi/kL5RCahZFxM/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -649,7 +899,7 @@
    "channelId": "UCYzf9qQ3w7ujFThlCHI4y0A",
    "channelTitle": "대글이",
    "publishedAt": "2026-12-07T10:31:11Z",
-   "views": 700181,
+   "views": 718948,
    "thumbnail": "https://i.ytimg.com/vi/sxRKL9lqp7Q/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -659,9 +909,19 @@
    "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
    "channelTitle": "숏마니아",
    "publishedAt": "2026-12-07T10:20:27Z",
-   "views": 1079820,
+   "views": 1104532,
    "thumbnail": "https://i.ytimg.com/vi/HmC-hWjatSI/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
+  },
+  {
+   "id": "JoKI1A_L_lU",
+   "title": "원이의 소름 돋는 메타인지 ㄷㄷ #리센느 #미나미 #제나 #원이 #메이 #리브",
+   "channelId": "UC9U1j7vjnlkCZKzd2FRz8fQ",
+   "channelTitle": "아수 Asoo",
+   "publishedAt": "2026-12-07T10:19:26Z",
+   "views": 202586,
+   "thumbnail": "https://i.ytimg.com/vi/JoKI1A_L_lU/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "7ImpdMf1KtI",
@@ -669,7 +929,7 @@
    "channelId": "UC7cTethLJUXIBaaLtd9mspg",
    "channelTitle": "갱상도아이돌",
    "publishedAt": "2026-12-07T10:15:21Z",
-   "views": 240581,
+   "views": 333557,
    "thumbnail": "https://i.ytimg.com/vi/7ImpdMf1KtI/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -679,7 +939,7 @@
    "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
    "channelTitle": "아이돌zip",
    "publishedAt": "2026-12-07T10:01:22Z",
-   "views": 1127533,
+   "views": 1129162,
    "thumbnail": "https://i.ytimg.com/vi/ToM_tdC6LkU/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -689,7 +949,7 @@
    "channelId": "UCw9rzN27eKFf1xiRHMymunA",
    "channelTitle": "RESCENE log 리센느 로그",
    "publishedAt": "2026-12-07T09:41:58Z",
-   "views": 259111,
+   "views": 263317,
    "thumbnail": "https://i.ytimg.com/vi/9MaXSRIZ0HA/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -699,9 +959,19 @@
    "channelId": "UCVnTLCYzZKmMwG5NFJAtvlQ",
    "channelTitle": "globalmoviestar",
    "publishedAt": "2026-12-07T09:00:35Z",
-   "views": 206513,
+   "views": 221912,
    "thumbnail": "https://i.ytimg.com/vi/OByD9H6A5M8/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
+  },
+  {
+   "id": "NsCoaYwXZVk",
+   "title": "#미나미 님과 #유나 의 𝓡𝓾𝓷𝓷𝓲𝓷' 𝓸𝓷 #IceCreamChallenge 🍦🫶🩵 #ITZY #YUNA #RESCENE #리센느 #MINAMI",
+   "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+   "channelTitle": "ITZY",
+   "publishedAt": "2026-12-07T09:00:09Z",
+   "views": 221248,
+   "thumbnail": "https://i.ytimg.com/vi/NsCoaYwXZVk/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "i5CgByu5jOs",
@@ -709,7 +979,7 @@
    "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
    "channelTitle": "짤잉 Zzal ing",
    "publishedAt": "2026-12-07T08:43:36Z",
-   "views": 301051,
+   "views": 301289,
    "thumbnail": "https://i.ytimg.com/vi/i5CgByu5jOs/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -719,7 +989,7 @@
    "channelId": "UC1_UY1zoWwdX_RGrn5gIPaQ",
    "channelTitle": "차트충",
    "publishedAt": "2026-12-07T08:33:15Z",
-   "views": 200264,
+   "views": 201357,
    "thumbnail": "https://i.ytimg.com/vi/iuGmE6HKaVg/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -729,7 +999,7 @@
    "channelId": "UC-C8Repp9DykQq0qpe3BOVQ",
    "channelTitle": "꾸센느",
    "publishedAt": "2026-12-07T08:30:22Z",
-   "views": 1122616,
+   "views": 1153224,
    "thumbnail": "https://i.ytimg.com/vi/HdiryUiPHrg/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -739,7 +1009,7 @@
    "channelId": "UCZz8Ek9aUJeawsWmfxezkxw",
    "channelTitle": "돌줍는언니",
    "publishedAt": "2026-12-07T08:13:29Z",
-   "views": 482957,
+   "views": 603654,
    "thumbnail": "https://i.ytimg.com/vi/sq4VtaBGaVk/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -749,7 +1019,7 @@
    "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
    "channelTitle": "리센느상사",
    "publishedAt": "2026-12-07T08:00:40Z",
-   "views": 331275,
+   "views": 352391,
    "thumbnail": "https://i.ytimg.com/vi/YQ857AkFHD4/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -759,7 +1029,7 @@
    "channelId": "UCbUqksQVqsDSOFL1ZmrjmzQ",
    "channelTitle": "예뿡거",
    "publishedAt": "2026-12-07T08:00:18Z",
-   "views": 658349,
+   "views": 701745,
    "thumbnail": "https://i.ytimg.com/vi/D1x5XWeuXlg/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -769,7 +1039,7 @@
    "channelId": "UC5D79x72IRhSg5nITgiK8Zg",
    "channelTitle": "리마인드",
    "publishedAt": "2026-12-07T07:10:16Z",
-   "views": 278451,
+   "views": 279211,
    "thumbnail": "https://i.ytimg.com/vi/AFcfIiuPse8/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -779,7 +1049,7 @@
    "channelId": "UC-C8Repp9DykQq0qpe3BOVQ",
    "channelTitle": "꾸센느",
    "publishedAt": "2026-12-07T06:30:09Z",
-   "views": 692179,
+   "views": 714304,
    "thumbnail": "https://i.ytimg.com/vi/ZtWMzuAGsuU/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -789,7 +1059,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-07T06:07:12Z",
-   "views": 765551,
+   "views": 778858,
    "thumbnail": "https://i.ytimg.com/vi/ycVknVJq1Pk/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -799,7 +1069,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-07T06:00:30Z",
-   "views": 1756490,
+   "views": 1867396,
    "thumbnail": "https://i.ytimg.com/vi/G8KE4M_4K1Q/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -809,7 +1079,7 @@
    "channelId": "UC3SdN6zUrvfYDZDcdz4YVzQ",
    "channelTitle": "잘삿다",
    "publishedAt": "2026-12-07T06:00:25Z",
-   "views": 383976,
+   "views": 404558,
    "thumbnail": "https://i.ytimg.com/vi/_ZrD_WuY79s/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -819,9 +1089,19 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-07T04:26:17Z",
-   "views": 2524337,
+   "views": 2550601,
    "thumbnail": "https://i.ytimg.com/vi/FLRRfn_7vCw/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
+  },
+  {
+   "id": "ILWMs2wT39Y",
+   "title": "리센느 영상 평생 소장용 KGMA ‘백화요란’ 댄스브레이크 #리센느 #KGMA",
+   "channelId": "UC1Y8w0qPcJMteyL8AFXmn5A",
+   "channelTitle": "리센느마인",
+   "publishedAt": "2026-12-07T03:30:04Z",
+   "views": 211995,
+   "thumbnail": "https://i.ytimg.com/vi/ILWMs2wT39Y/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "y1IpGld-nUw",
@@ -829,7 +1109,7 @@
    "channelId": "UCNCAAain-SdEBg4b-g5W1KA",
    "channelTitle": "피코 라이브",
    "publishedAt": "2026-12-07T03:00:19Z",
-   "views": 231770,
+   "views": 243935,
    "thumbnail": "https://i.ytimg.com/vi/y1IpGld-nUw/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -839,7 +1119,7 @@
    "channelId": "UCoE3LLb-xpntrL7D7a1PKvw",
    "channelTitle": "러블리타임",
    "publishedAt": "2026-12-07T03:00:07Z",
-   "views": 512085,
+   "views": 519754,
    "thumbnail": "https://i.ytimg.com/vi/veW2lzzo87c/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -849,7 +1129,7 @@
    "channelId": "UCtuvdF8hRgj9jMG3nXouOnw",
    "channelTitle": "리센느입니다",
    "publishedAt": "2026-12-07T01:00:13Z",
-   "views": 303466,
+   "views": 318042,
    "thumbnail": "https://i.ytimg.com/vi/qRH7t2Fv9mc/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -859,7 +1139,7 @@
    "channelId": "UC2P1nfaBfV_FU_p7BNk11Bw",
    "channelTitle": "리센느를좋아하세요?",
    "publishedAt": "2026-12-06T23:10:24Z",
-   "views": 1531526,
+   "views": 1578952,
    "thumbnail": "https://i.ytimg.com/vi/V26Tk6gIcRs/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -869,7 +1149,7 @@
    "channelId": "UCKai3URoZ3kKGXSLGKHWIfA",
    "channelTitle": "예능 뭐볼래",
    "publishedAt": "2026-12-06T22:00:10Z",
-   "views": 295139,
+   "views": 307142,
    "thumbnail": "https://i.ytimg.com/vi/ZtOgKJx-k7E/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -879,7 +1159,7 @@
    "channelId": "UCmiG6R2scqDEic3UIIcZshg",
    "channelTitle": "스타도슨트",
    "publishedAt": "2026-12-06T21:30:18Z",
-   "views": 250715,
+   "views": 255324,
    "thumbnail": "https://i.ytimg.com/vi/foNNjht6BTk/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -889,7 +1169,7 @@
    "channelId": "UCmiG6R2scqDEic3UIIcZshg",
    "channelTitle": "스타도슨트",
    "publishedAt": "2026-12-06T17:09:58Z",
-   "views": 1351037,
+   "views": 1396356,
    "thumbnail": "https://i.ytimg.com/vi/4Dbc4OkFJkw/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -899,7 +1179,7 @@
    "channelId": "UCgOFru7WuYjgGGXnpNI8Qtw",
    "channelTitle": "☆Once in a Million☆",
    "publishedAt": "2026-12-06T15:51:25Z",
-   "views": 383238,
+   "views": 426242,
    "thumbnail": "https://i.ytimg.com/vi/mIvlmkQ3mB8/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -909,7 +1189,7 @@
    "channelId": "UCqbjQFjKYwKvkUu1oH3gdOw",
    "channelTitle": "햇살메이",
    "publishedAt": "2026-12-06T15:43:42Z",
-   "views": 527268,
+   "views": 940915,
    "thumbnail": "https://i.ytimg.com/vi/zpsm944Z0Zg/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -919,7 +1199,7 @@
    "channelId": "UCtiObj3CsEAdNU6ZPWDsddQ",
    "channelTitle": "TOMORROW X TOGETHER OFFICIAL",
    "publishedAt": "2026-12-06T14:15:00Z",
-   "views": 307252,
+   "views": 331593,
    "thumbnail": "https://i.ytimg.com/vi/Nerv7zIWVaQ/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -929,7 +1209,7 @@
    "channelId": "UCmiG6R2scqDEic3UIIcZshg",
    "channelTitle": "스타도슨트",
    "publishedAt": "2026-12-06T13:53:57Z",
-   "views": 527499,
+   "views": 530267,
    "thumbnail": "https://i.ytimg.com/vi/a8dyqXDJ240/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -939,7 +1219,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-06T13:33:13Z",
-   "views": 248692,
+   "views": 250730,
    "thumbnail": "https://i.ytimg.com/vi/DtC9oxhwCTU/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -949,7 +1229,7 @@
    "channelId": "UCZJ-pp4DEcdTAj2VrsOooJw",
    "channelTitle": "리센느어택",
    "publishedAt": "2026-12-06T13:19:22Z",
-   "views": 213368,
+   "views": 214808,
    "thumbnail": "https://i.ytimg.com/vi/9mBmaL6T-nw/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -959,7 +1239,7 @@
    "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
    "channelTitle": "아이돌zip",
    "publishedAt": "2026-12-06T13:12:42Z",
-   "views": 363740,
+   "views": 365760,
    "thumbnail": "https://i.ytimg.com/vi/oi5lj-SNRo4/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -969,7 +1249,7 @@
    "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
    "channelTitle": "숏마니아",
    "publishedAt": "2026-12-06T12:51:16Z",
-   "views": 351201,
+   "views": 352071,
    "thumbnail": "https://i.ytimg.com/vi/IkFQBccRdUU/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -979,7 +1259,7 @@
    "channelId": "UCghAwDF4MqWngtJhQM0Cmeg",
    "channelTitle": "오이구름의 윙덕질",
    "publishedAt": "2026-12-06T12:37:40Z",
-   "views": 281167,
+   "views": 293979,
    "thumbnail": "https://i.ytimg.com/vi/HUr4g2sVU5k/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -989,7 +1269,7 @@
    "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
    "channelTitle": "아이돌zip",
    "publishedAt": "2026-12-06T12:34:32Z",
-   "views": 423534,
+   "views": 427411,
    "thumbnail": "https://i.ytimg.com/vi/TpoOxe4_Tyc/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -999,7 +1279,7 @@
    "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
    "channelTitle": "짤잉 Zzal ing",
    "publishedAt": "2026-12-06T12:27:59Z",
-   "views": 761770,
+   "views": 765654,
    "thumbnail": "https://i.ytimg.com/vi/1s9MHDFxdlE/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1009,7 +1289,7 @@
    "channelId": "UC2P1nfaBfV_FU_p7BNk11Bw",
    "channelTitle": "리센느를좋아하세요?",
    "publishedAt": "2026-12-06T12:06:16Z",
-   "views": 374239,
+   "views": 377717,
    "thumbnail": "https://i.ytimg.com/vi/Xoqv-U3qS0Y/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1019,7 +1299,7 @@
    "channelId": "UCD6jGb-t8XDdGVolkkanW-w",
    "channelTitle": "퀸 베일리",
    "publishedAt": "2026-12-06T11:40:03Z",
-   "views": 314338,
+   "views": 320971,
    "thumbnail": "https://i.ytimg.com/vi/3yO5Tine_D0/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1029,7 +1309,7 @@
    "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
    "channelTitle": "짤잉 Zzal ing",
    "publishedAt": "2026-12-06T11:37:18Z",
-   "views": 396596,
+   "views": 399181,
    "thumbnail": "https://i.ytimg.com/vi/rz7t3PTBT1I/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1039,7 +1319,7 @@
    "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
    "channelTitle": "숏마니아",
    "publishedAt": "2026-12-06T11:33:35Z",
-   "views": 580899,
+   "views": 582846,
    "thumbnail": "https://i.ytimg.com/vi/Qj1DWxEbgIQ/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1049,7 +1329,7 @@
    "channelId": "UCNCAAain-SdEBg4b-g5W1KA",
    "channelTitle": "피코 라이브",
    "publishedAt": "2026-12-06T11:30:18Z",
-   "views": 456638,
+   "views": 464563,
    "thumbnail": "https://i.ytimg.com/vi/W_sgdhPJBGs/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1059,7 +1339,7 @@
    "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
    "channelTitle": "아이돌zip",
    "publishedAt": "2026-12-06T11:01:56Z",
-   "views": 451179,
+   "views": 452455,
    "thumbnail": "https://i.ytimg.com/vi/Pkx3I_GbyTM/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1069,7 +1349,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-06T11:00:38Z",
-   "views": 313837,
+   "views": 324344,
    "thumbnail": "https://i.ytimg.com/vi/4dwVI_fg3AM/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1079,7 +1359,7 @@
    "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
    "channelTitle": "짤잉 Zzal ing",
    "publishedAt": "2026-12-06T10:51:14Z",
-   "views": 391800,
+   "views": 393863,
    "thumbnail": "https://i.ytimg.com/vi/ptEfuaR0Cms/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1089,7 +1369,7 @@
    "channelId": "UCZJ-pp4DEcdTAj2VrsOooJw",
    "channelTitle": "리센느어택",
    "publishedAt": "2026-12-06T10:20:31Z",
-   "views": 1226034,
+   "views": 1238797,
    "thumbnail": "https://i.ytimg.com/vi/hvnO7RbycH8/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1099,7 +1379,7 @@
    "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
    "channelTitle": "리센느상사",
    "publishedAt": "2026-12-06T09:55:07Z",
-   "views": 500874,
+   "views": 513448,
    "thumbnail": "https://i.ytimg.com/vi/8IuuLmGssRU/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1109,7 +1389,7 @@
    "channelId": "UCZJ-pp4DEcdTAj2VrsOooJw",
    "channelTitle": "리센느어택",
    "publishedAt": "2026-12-06T09:54:23Z",
-   "views": 3523818,
+   "views": 3539362,
    "thumbnail": "https://i.ytimg.com/vi/UP6jdE1a0sg/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1119,7 +1399,7 @@
    "channelId": "UCvsG-978Xr9SuRdvVL5Rv8g",
    "channelTitle": "뮤드숏",
    "publishedAt": "2026-12-06T09:51:23Z",
-   "views": 363571,
+   "views": 364277,
    "thumbnail": "https://i.ytimg.com/vi/tTHZYcLWQ30/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1129,7 +1409,7 @@
    "channelId": "UC-C8Repp9DykQq0qpe3BOVQ",
    "channelTitle": "꾸센느",
    "publishedAt": "2026-12-06T09:23:20Z",
-   "views": 269815,
+   "views": 270966,
    "thumbnail": "https://i.ytimg.com/vi/nV1EP-EpzF4/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1139,7 +1419,7 @@
    "channelId": "UCNlyuygAL-YjAFhVdlUML_w",
    "channelTitle": "소개해줄게",
    "publishedAt": "2026-12-06T09:12:09Z",
-   "views": 230028,
+   "views": 236479,
    "thumbnail": "https://i.ytimg.com/vi/WQ1QcyAVmyw/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1149,7 +1429,7 @@
    "channelId": "UC7Tj7NBmjXUJrcojKIc6jhQ",
    "channelTitle": "K-인정",
    "publishedAt": "2026-12-06T09:07:18Z",
-   "views": 584754,
+   "views": 590046,
    "thumbnail": "https://i.ytimg.com/vi/-JnvjeYtAgM/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1159,7 +1439,7 @@
    "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
    "channelTitle": "아이돌zip",
    "publishedAt": "2026-12-06T08:56:42Z",
-   "views": 533609,
+   "views": 534212,
    "thumbnail": "https://i.ytimg.com/vi/9t94X3VsVgA/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1169,7 +1449,7 @@
    "channelId": "UCxj0ODVHzxmUEPcpPzc_LXg",
    "channelTitle": "상아돌",
    "publishedAt": "2026-12-06T08:08:34Z",
-   "views": 710746,
+   "views": 803851,
    "thumbnail": "https://i.ytimg.com/vi/NrQDPG7CO8w/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1179,7 +1459,7 @@
    "channelId": "UCwfAo_TlmL0gQH9GV4AAS_Q",
    "channelTitle": "최애한컷",
    "publishedAt": "2026-12-06T06:00:06Z",
-   "views": 242911,
+   "views": 244257,
    "thumbnail": "https://i.ytimg.com/vi/33Mly2rzdKc/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1189,7 +1469,7 @@
    "channelId": "UC1Y8w0qPcJMteyL8AFXmn5A",
    "channelTitle": "리센느마인",
    "publishedAt": "2026-12-06T05:45:08Z",
-   "views": 273615,
+   "views": 275956,
    "thumbnail": "https://i.ytimg.com/vi/1y7alEM4q1s/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1199,7 +1479,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-06T05:31:30Z",
-   "views": 1481141,
+   "views": 1498690,
    "thumbnail": "https://i.ytimg.com/vi/KXrAMIcByiY/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1209,7 +1489,7 @@
    "channelId": "UCNCAAain-SdEBg4b-g5W1KA",
    "channelTitle": "피코 라이브",
    "publishedAt": "2026-12-06T05:22:43Z",
-   "views": 263568,
+   "views": 279074,
    "thumbnail": "https://i.ytimg.com/vi/7Mb9o9zKxsk/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -1219,7 +1499,7 @@
    "channelId": "UCaeuxO7GaDfiWtSBEz5kH1A",
    "channelTitle": "favory",
    "publishedAt": "2026-12-06T04:52:56Z",
-   "views": 363556,
+   "views": 365311,
    "thumbnail": "https://i.ytimg.com/vi/GSLv5gcSROc/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1229,7 +1509,7 @@
    "channelId": "UCczGtrIDcu2Be8igYN5nW4w",
    "channelTitle": "연이버니",
    "publishedAt": "2026-12-06T04:33:47Z",
-   "views": 692463,
+   "views": 761845,
    "thumbnail": "https://i.ytimg.com/vi/HCC1Wj1Ll5Q/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1239,7 +1519,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-06T03:39:29Z",
-   "views": 969123,
+   "views": 973223,
    "thumbnail": "https://i.ytimg.com/vi/XoDLSF6IbAI/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1249,7 +1529,7 @@
    "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
    "channelTitle": "리센느상사",
    "publishedAt": "2026-12-06T03:00:39Z",
-   "views": 299191,
+   "views": 306300,
    "thumbnail": "https://i.ytimg.com/vi/sZZKqlmySjU/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1259,7 +1539,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-06T02:29:32Z",
-   "views": 1098151,
+   "views": 1119099,
    "thumbnail": "https://i.ytimg.com/vi/33ldKJj_z_g/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -1269,7 +1549,7 @@
    "channelId": "UCpbWtEo40DkbcQX6XDdn8AQ",
    "channelTitle": "부리부리김까엉",
    "publishedAt": "2026-12-06T00:45:31Z",
-   "views": 223301,
+   "views": 225230,
    "thumbnail": "https://i.ytimg.com/vi/UKLPaQsVKro/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1279,7 +1559,7 @@
    "channelId": "UCzWmAl6fF_zhSA49nizWN8A",
    "channelTitle": "깡숏",
    "publishedAt": "2026-12-05T22:00:36Z",
-   "views": 290843,
+   "views": 291757,
    "thumbnail": "https://i.ytimg.com/vi/XW44XPoXFnc/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -1289,7 +1569,7 @@
    "channelId": "UCvsG-978Xr9SuRdvVL5Rv8g",
    "channelTitle": "뮤드숏",
    "publishedAt": "2026-12-05T22:00:35Z",
-   "views": 667814,
+   "views": 670460,
    "thumbnail": "https://i.ytimg.com/vi/U8dpxVVE7Bw/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1299,7 +1579,7 @@
    "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
    "channelTitle": "아이돌zip",
    "publishedAt": "2026-12-05T18:46:36Z",
-   "views": 768034,
+   "views": 770592,
    "thumbnail": "https://i.ytimg.com/vi/JKFclU1kSfU/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1309,7 +1589,7 @@
    "channelId": "UCtuvdF8hRgj9jMG3nXouOnw",
    "channelTitle": "리센느입니다",
    "publishedAt": "2026-12-05T18:00:36Z",
-   "views": 335112,
+   "views": 346185,
    "thumbnail": "https://i.ytimg.com/vi/hh7K6iYV7gM/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1319,7 +1599,7 @@
    "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
    "channelTitle": "아이돌zip",
    "publishedAt": "2026-12-05T17:58:28Z",
-   "views": 687276,
+   "views": 688772,
    "thumbnail": "https://i.ytimg.com/vi/4yKGYPnUf5A/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1329,7 +1609,7 @@
    "channelId": "UCzPyI-hHYKH3H9zKbpxgtSg",
    "channelTitle": "쩔지",
    "publishedAt": "2026-12-05T16:34:11Z",
-   "views": 237453,
+   "views": 241880,
    "thumbnail": "https://i.ytimg.com/vi/NZ7tnfMYmjw/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1339,7 +1619,7 @@
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-05T16:25:13Z",
-   "views": 215841,
+   "views": 216150,
    "thumbnail": "https://i.ytimg.com/vi/P4c4QclMwhg/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1349,9 +1629,19 @@
    "channelId": "UCG_ybyFrrssSL8zDvI0L7MA",
    "channelTitle": "셀럽모드",
    "publishedAt": "2026-12-05T16:23:36Z",
-   "views": 626470,
+   "views": 640958,
    "thumbnail": "https://i.ytimg.com/vi/XJhb350BSuE/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
+  },
+  {
+   "id": "NnqiYoCRoKk",
+   "title": "시상식 끝나고 고윤정이랑 인사하는 리센느",
+   "channelId": "UCTMwffXJZo1oHANOpL6Bfxg",
+   "channelTitle": "붐업추",
+   "publishedAt": "2026-12-05T16:19:52Z",
+   "views": 2665096,
+   "thumbnail": "https://i.ytimg.com/vi/NnqiYoCRoKk/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "CQ-1IAC635Q",
@@ -1359,9 +1649,19 @@
    "channelId": "UCotlTbxzgak9v4EYEcBtzlg",
    "channelTitle": "스타최고",
    "publishedAt": "2026-12-05T16:18:51Z",
-   "views": 500271,
+   "views": 576058,
    "thumbnail": "https://i.ytimg.com/vi/CQ-1IAC635Q/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
+  },
+  {
+   "id": "-NAho6zCeDE",
+   "title": "리센느 러브어택 보다가 ITZY도 리마인 된 순간?  #AAA2026",
+   "channelId": "UC3acShbbqSMwC53K_yTkNmg",
+   "channelTitle": "Stan Moment",
+   "publishedAt": "2026-12-05T16:15:29Z",
+   "views": 314937,
+   "thumbnail": "https://i.ytimg.com/vi/-NAho6zCeDE/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "dflw3u4CpHY",
@@ -1369,7 +1669,7 @@
    "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
    "channelTitle": "숏마니아",
    "publishedAt": "2026-12-05T15:08:06Z",
-   "views": 292006,
+   "views": 292171,
    "thumbnail": "https://i.ytimg.com/vi/dflw3u4CpHY/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1379,7 +1679,7 @@
    "channelId": "UCZJ-pp4DEcdTAj2VrsOooJw",
    "channelTitle": "리센느어택",
    "publishedAt": "2026-12-05T14:50:17Z",
-   "views": 487785,
+   "views": 503877,
    "thumbnail": "https://i.ytimg.com/vi/lPS3MLvOOig/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1389,7 +1689,7 @@
    "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
    "channelTitle": "숏마니아",
    "publishedAt": "2026-12-05T14:39:29Z",
-   "views": 447142,
+   "views": 447916,
    "thumbnail": "https://i.ytimg.com/vi/6F3PZ0xiIgU/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1399,7 +1699,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-05T14:30:24Z",
-   "views": 1107697,
+   "views": 1134794,
    "thumbnail": "https://i.ytimg.com/vi/hwnNIMlVd7M/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1409,7 +1709,7 @@
    "channelId": "UCpbWtEo40DkbcQX6XDdn8AQ",
    "channelTitle": "부리부리김까엉",
    "publishedAt": "2026-12-05T14:04:08Z",
-   "views": 225796,
+   "views": 248398,
    "thumbnail": "https://i.ytimg.com/vi/FHEYaPgcPRQ/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -1419,7 +1719,7 @@
    "channelId": "UCNCAAain-SdEBg4b-g5W1KA",
    "channelTitle": "피코 라이브",
    "publishedAt": "2026-12-05T13:27:41Z",
-   "views": 319049,
+   "views": 337578,
    "thumbnail": "https://i.ytimg.com/vi/hzzb8OdhfUc/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1429,7 +1729,7 @@
    "channelId": "UCvsG-978Xr9SuRdvVL5Rv8g",
    "channelTitle": "뮤드숏",
    "publishedAt": "2026-12-05T13:11:35Z",
-   "views": 1234453,
+   "views": 1246146,
    "thumbnail": "https://i.ytimg.com/vi/hCSx7_81Qa8/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1439,7 +1739,7 @@
    "channelId": "UCg0WWzQpE6-dQ43smwUrMPg",
    "channelTitle": "IDOLCATCHUP",
    "publishedAt": "2026-12-05T12:35:31Z",
-   "views": 1264248,
+   "views": 1304934,
    "thumbnail": "https://i.ytimg.com/vi/9nHc8cGwfMg/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1449,7 +1749,7 @@
    "channelId": "UCmiG6R2scqDEic3UIIcZshg",
    "channelTitle": "스타도슨트",
    "publishedAt": "2026-12-05T12:34:24Z",
-   "views": 763625,
+   "views": 764949,
    "thumbnail": "https://i.ytimg.com/vi/9oi05jRySIs/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1459,7 +1759,7 @@
    "channelId": "UCZUGjpRkk_IKUfhSDhtyRag",
    "channelTitle": "MOAday",
    "publishedAt": "2026-12-05T12:15:21Z",
-   "views": 402383,
+   "views": 598596,
    "thumbnail": "https://i.ytimg.com/vi/pG2_O9szH9E/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -1469,7 +1769,7 @@
    "channelId": "UC0M6MPMH0dcxFUfEbk2x0Bw",
    "channelTitle": "리센느룽",
    "publishedAt": "2026-12-05T12:15:16Z",
-   "views": 432587,
+   "views": 474841,
    "thumbnail": "https://i.ytimg.com/vi/g0elKxNh6D4/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1479,7 +1779,7 @@
    "channelId": "UCtuvdF8hRgj9jMG3nXouOnw",
    "channelTitle": "리센느입니다",
    "publishedAt": "2026-12-05T12:15:07Z",
-   "views": 444526,
+   "views": 447566,
    "thumbnail": "https://i.ytimg.com/vi/v4kFEE8MN2A/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1489,7 +1789,7 @@
    "channelId": "UC2P1nfaBfV_FU_p7BNk11Bw",
    "channelTitle": "리센느를좋아하세요?",
    "publishedAt": "2026-12-05T12:06:31Z",
-   "views": 3860012,
+   "views": 4149578,
    "thumbnail": "https://i.ytimg.com/vi/GBxGJFWDnSw/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1499,7 +1799,7 @@
    "channelId": "UCoE3LLb-xpntrL7D7a1PKvw",
    "channelTitle": "러블리타임",
    "publishedAt": "2026-12-05T12:00:11Z",
-   "views": 366927,
+   "views": 374556,
    "thumbnail": "https://i.ytimg.com/vi/KBEN1keqGc4/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -1509,7 +1809,7 @@
    "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
    "channelTitle": "아이돌zip",
    "publishedAt": "2026-12-05T11:44:22Z",
-   "views": 5237929,
+   "views": 5270388,
    "thumbnail": "https://i.ytimg.com/vi/3xZ3ZWWY0y4/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1519,7 +1819,7 @@
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-05T11:24:14Z",
-   "views": 462041,
+   "views": 462427,
    "thumbnail": "https://i.ytimg.com/vi/2J654jIa49U/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1529,7 +1829,7 @@
    "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
    "channelTitle": "짤잉 Zzal ing",
    "publishedAt": "2026-12-05T11:20:20Z",
-   "views": 389822,
+   "views": 393384,
    "thumbnail": "https://i.ytimg.com/vi/o1U_u3Gl0gI/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1539,7 +1839,7 @@
    "channelId": "UChaomp86Fc-vtf5DmqgRX5Q",
    "channelTitle": "쎈둥이",
    "publishedAt": "2026-12-05T10:30:24Z",
-   "views": 279495,
+   "views": 332861,
    "thumbnail": "https://i.ytimg.com/vi/5q3MQ42woZc/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1549,7 +1849,7 @@
    "channelId": "UCtuvdF8hRgj9jMG3nXouOnw",
    "channelTitle": "리센느입니다",
    "publishedAt": "2026-12-05T10:10:06Z",
-   "views": 360768,
+   "views": 370246,
    "thumbnail": "https://i.ytimg.com/vi/FDEfdLXBVjA/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1559,7 +1859,7 @@
    "channelId": "UCwfAo_TlmL0gQH9GV4AAS_Q",
    "channelTitle": "최애한컷",
    "publishedAt": "2026-12-05T10:00:08Z",
-   "views": 204146,
+   "views": 207833,
    "thumbnail": "https://i.ytimg.com/vi/M3r-dSGrxn4/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -1569,7 +1869,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-05T09:07:04Z",
-   "views": 761868,
+   "views": 801490,
    "thumbnail": "https://i.ytimg.com/vi/utH1I3MuboI/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1579,7 +1879,7 @@
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-05T08:43:10Z",
-   "views": 212236,
+   "views": 212703,
    "thumbnail": "https://i.ytimg.com/vi/Xr10zG4fY5c/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1589,7 +1889,7 @@
    "channelId": "UCmeibYrEVghuR931WurRpBw",
    "channelTitle": "핫큐",
    "publishedAt": "2026-12-05T08:15:37Z",
-   "views": 290457,
+   "views": 302746,
    "thumbnail": "https://i.ytimg.com/vi/7RcIS8ZYzFE/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1599,7 +1899,7 @@
    "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
    "channelTitle": "RESCENE",
    "publishedAt": "2026-12-05T08:00:28Z",
-   "views": 280969,
+   "views": 292499,
    "thumbnail": "https://i.ytimg.com/vi/YocR9Jw20n8/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1609,7 +1909,7 @@
    "channelId": "UCbUqksQVqsDSOFL1ZmrjmzQ",
    "channelTitle": "예뿡거",
    "publishedAt": "2026-12-05T08:00:05Z",
-   "views": 317014,
+   "views": 339820,
    "thumbnail": "https://i.ytimg.com/vi/65htaWzYGN0/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1619,7 +1919,7 @@
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-05T07:47:47Z",
-   "views": 1127539,
+   "views": 1136810,
    "thumbnail": "https://i.ytimg.com/vi/dU_1kETXLq0/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1629,7 +1929,7 @@
    "channelId": "UCOhqvWFlUG3Ik4oCE7PKNCw",
    "channelTitle": "리센느도감",
    "publishedAt": "2026-12-05T07:45:06Z",
-   "views": 407493,
+   "views": 459688,
    "thumbnail": "https://i.ytimg.com/vi/Mvk5uqGKSWk/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1639,7 +1939,7 @@
    "channelId": "UCvKHdFBJoUQ-Am4LiLJIIfg",
    "channelTitle": "봉덕각시",
    "publishedAt": "2026-12-05T07:15:13Z",
-   "views": 222397,
+   "views": 231495,
    "thumbnail": "https://i.ytimg.com/vi/8x-ZDtS3lJk/mqdefault.jpg",
    "listedAt": "2026-12-08T21:54:14Z"
   },
@@ -1649,7 +1949,7 @@
    "channelId": "UCGG7G16KQBSLKhoSKayew7w",
    "channelTitle": "삼촌의 덕질",
    "publishedAt": "2026-12-05T06:57:30Z",
-   "views": 360673,
+   "views": 379567,
    "thumbnail": "https://i.ytimg.com/vi/Ws6ggG4dGRA/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1659,7 +1959,7 @@
    "channelId": "UC-C8Repp9DykQq0qpe3BOVQ",
    "channelTitle": "꾸센느",
    "publishedAt": "2026-12-05T06:30:19Z",
-   "views": 767950,
+   "views": 780805,
    "thumbnail": "https://i.ytimg.com/vi/J0t3sg7BF_0/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1669,7 +1969,7 @@
    "channelId": "UCmiG6R2scqDEic3UIIcZshg",
    "channelTitle": "스타도슨트",
    "publishedAt": "2026-12-05T06:09:54Z",
-   "views": 1096541,
+   "views": 1130578,
    "thumbnail": "https://i.ytimg.com/vi/WP2nFUhlHrk/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1679,7 +1979,7 @@
    "channelId": "UCRFlT8PoARA2Rkb644mgipQ",
    "channelTitle": "캡로그",
    "publishedAt": "2026-12-05T05:08:15Z",
-   "views": 588676,
+   "views": 617376,
    "thumbnail": "https://i.ytimg.com/vi/DMD7g47FhQk/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1689,7 +1989,7 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-05T04:56:18Z",
-   "views": 309385,
+   "views": 311648,
    "thumbnail": "https://i.ytimg.com/vi/UMHRV1jmDUQ/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1699,7 +1999,7 @@
    "channelId": "UCotlTbxzgak9v4EYEcBtzlg",
    "channelTitle": "스타최고",
    "publishedAt": "2026-12-05T04:43:35Z",
-   "views": 310831,
+   "views": 499039,
    "thumbnail": "https://i.ytimg.com/vi/A7dfHvfHJcc/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -1709,7 +2009,7 @@
    "channelId": "UCKsMz2PuoGAm39WFrOXJgqw",
    "channelTitle": "덕질_zip",
    "publishedAt": "2026-12-05T04:10:09Z",
-   "views": 465640,
+   "views": 489872,
    "thumbnail": "https://i.ytimg.com/vi/HMtLKZRGdRY/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1719,7 +2019,7 @@
    "channelId": "UCzFcnvuYkCVnYNDm-XN1DLg",
    "channelTitle": "리센느좋아해?",
    "publishedAt": "2026-12-05T02:28:29Z",
-   "views": 269870,
+   "views": 275329,
    "thumbnail": "https://i.ytimg.com/vi/ggIcArmFszg/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1729,7 +2029,7 @@
    "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
    "channelTitle": "짤잉 Zzal ing",
    "publishedAt": "2026-12-05T01:18:29Z",
-   "views": 2401572,
+   "views": 2495258,
    "thumbnail": "https://i.ytimg.com/vi/rwfdcqL5U04/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1739,7 +2039,7 @@
    "channelId": "UCqaJsaeQxqg02IbumnA9Slw",
    "channelTitle": "알고보니또리센느",
    "publishedAt": "2026-12-05T00:56:23Z",
-   "views": 274842,
+   "views": 294735,
    "thumbnail": "https://i.ytimg.com/vi/Q3hyOrwKUjQ/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1749,7 +2049,7 @@
    "channelId": "UCncamBogskla3wQ7V_LjIMA",
    "channelTitle": "센느콩",
    "publishedAt": "2026-12-04T23:15:19Z",
-   "views": 400538,
+   "views": 409003,
    "thumbnail": "https://i.ytimg.com/vi/GWX2ZPTUGXc/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1759,7 +2059,7 @@
    "channelId": "UCvsG-978Xr9SuRdvVL5Rv8g",
    "channelTitle": "뮤드숏",
    "publishedAt": "2026-12-04T22:30:12Z",
-   "views": 262887,
+   "views": 267743,
    "thumbnail": "https://i.ytimg.com/vi/dCySgt-yAso/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1769,7 +2069,7 @@
    "channelId": "UCVtjz25XwdvocO4OZ9-H73Q",
    "channelTitle": "RE:센느컷",
    "publishedAt": "2026-12-04T22:00:24Z",
-   "views": 270911,
+   "views": 311892,
    "thumbnail": "https://i.ytimg.com/vi/trF5SoKFUxs/mqdefault.jpg",
    "listedAt": "2026-12-07T23:46:22Z"
   },
@@ -1779,7 +2079,7 @@
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-04T21:53:08Z",
-   "views": 292033,
+   "views": 295968,
    "thumbnail": "https://i.ytimg.com/vi/bEmRsdbNgjk/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1789,7 +2089,7 @@
    "channelId": "UCg0WWzQpE6-dQ43smwUrMPg",
    "channelTitle": "IDOLCATCHUP",
    "publishedAt": "2026-12-04T19:00:26Z",
-   "views": 513183,
+   "views": 529479,
    "thumbnail": "https://i.ytimg.com/vi/9bBYEntIilk/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1799,7 +2099,7 @@
    "channelId": "UCMPrWr6ZgVfU9zBEIlLy4Rg",
    "channelTitle": "리썰냥",
    "publishedAt": "2026-12-04T17:50:00Z",
-   "views": 259374,
+   "views": 260887,
    "thumbnail": "https://i.ytimg.com/vi/nIA6oRm97gU/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1809,9 +2109,19 @@
    "channelId": "UCMPrWr6ZgVfU9zBEIlLy4Rg",
    "channelTitle": "리썰냥",
    "publishedAt": "2026-12-04T16:45:32Z",
-   "views": 647974,
+   "views": 709306,
    "thumbnail": "https://i.ytimg.com/vi/bgbHU19s328/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
+  },
+  {
+   "id": "mWH2LbT71Vo",
+   "title": "결국 일본에서 얼굴로 터진 리센느 리브",
+   "channelId": "UCMPrWr6ZgVfU9zBEIlLy4Rg",
+   "channelTitle": "리썰냥",
+   "publishedAt": "2026-12-04T15:15:22Z",
+   "views": 228765,
+   "thumbnail": "https://i.ytimg.com/vi/mWH2LbT71Vo/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "v-Zy7P9eqeM",
@@ -1819,7 +2129,7 @@
    "channelId": "UCmiG6R2scqDEic3UIIcZshg",
    "channelTitle": "스타도슨트",
    "publishedAt": "2026-12-04T15:04:34Z",
-   "views": 265314,
+   "views": 266488,
    "thumbnail": "https://i.ytimg.com/vi/v-Zy7P9eqeM/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1829,9 +2139,19 @@
    "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
    "channelTitle": "숏마니아",
    "publishedAt": "2026-12-04T14:52:44Z",
-   "views": 331290,
+   "views": 331511,
    "thumbnail": "https://i.ytimg.com/vi/PwZQjMqhIgo/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
+  },
+  {
+   "id": "JF57XXVzSNg",
+   "title": "꼭 흔들어버리는 리브ㅋ #rescene #리센느 #미나미 #리브",
+   "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
+   "channelTitle": "프루스트",
+   "publishedAt": "2026-12-04T13:07:17Z",
+   "views": 202683,
+   "thumbnail": "https://i.ytimg.com/vi/JF57XXVzSNg/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "Q-J1Qw3xgVo",
@@ -1839,9 +2159,19 @@
    "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
    "channelTitle": "돌픽갤러리",
    "publishedAt": "2026-12-04T13:05:38Z",
-   "views": 372608,
+   "views": 380056,
    "thumbnail": "https://i.ytimg.com/vi/Q-J1Qw3xgVo/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
+  },
+  {
+   "id": "bmjyL76dGyw",
+   "title": "5천만 뷰 제나 영상의 숨은 킬포",
+   "channelId": "UCoE3LLb-xpntrL7D7a1PKvw",
+   "channelTitle": "러블리타임",
+   "publishedAt": "2026-12-04T12:00:17Z",
+   "views": 2883208,
+   "thumbnail": "https://i.ytimg.com/vi/bmjyL76dGyw/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "W8tvNPqllj0",
@@ -1849,7 +2179,7 @@
    "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
    "channelTitle": "숏마니아",
    "publishedAt": "2026-12-04T11:52:41Z",
-   "views": 786142,
+   "views": 788313,
    "thumbnail": "https://i.ytimg.com/vi/W8tvNPqllj0/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1859,7 +2189,7 @@
    "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
    "channelTitle": "프루스트",
    "publishedAt": "2026-12-04T11:39:58Z",
-   "views": 1806933,
+   "views": 1981107,
    "thumbnail": "https://i.ytimg.com/vi/AOpxKDF2d58/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1869,7 +2199,7 @@
    "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
    "channelTitle": "숏마니아",
    "publishedAt": "2026-12-04T10:26:12Z",
-   "views": 226572,
+   "views": 226899,
    "thumbnail": "https://i.ytimg.com/vi/-DBhjmSLIbI/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1879,9 +2209,19 @@
    "channelId": "UC-C8Repp9DykQq0qpe3BOVQ",
    "channelTitle": "꾸센느",
    "publishedAt": "2026-12-04T10:17:01Z",
-   "views": 436701,
+   "views": 437524,
    "thumbnail": "https://i.ytimg.com/vi/4PVVnzGbv6Y/mqdefault.jpg",
    "listedAt": "2026-12-04T18:57:47Z"
+  },
+  {
+   "id": "M_5lcoQpocc",
+   "title": "딴건 다 참아도 이건 못참다는 리브 #리센느 #리브",
+   "channelId": "UCL4068pnYsaYgD_kVUgGmDw",
+   "channelTitle": "청량미넘치네",
+   "publishedAt": "2026-12-04T10:15:02Z",
+   "views": 360827,
+   "thumbnail": "https://i.ytimg.com/vi/M_5lcoQpocc/mqdefault.jpg",
+   "listedAt": "2026-12-11T03:18:46Z"
   },
   {
    "id": "y1YEApSAAEU",
@@ -1889,7 +2229,7 @@
    "channelId": "UCqUnzFlt5HjatxgMhgXuROA",
    "channelTitle": "K홀릭",
    "publishedAt": "2026-12-04T10:00:36Z",
-   "views": 565453,
+   "views": 576668,
    "thumbnail": "https://i.ytimg.com/vi/y1YEApSAAEU/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1899,7 +2239,7 @@
    "channelId": "UCoE3LLb-xpntrL7D7a1PKvw",
    "channelTitle": "러블리타임",
    "publishedAt": "2026-12-04T09:00:11Z",
-   "views": 231162,
+   "views": 231739,
    "thumbnail": "https://i.ytimg.com/vi/e5wwc5Nnt_U/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1909,7 +2249,7 @@
    "channelId": "UC-C8Repp9DykQq0qpe3BOVQ",
    "channelTitle": "꾸센느",
    "publishedAt": "2026-12-04T08:30:14Z",
-   "views": 474901,
+   "views": 522330,
    "thumbnail": "https://i.ytimg.com/vi/8DHm8VudWiU/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1919,7 +2259,7 @@
    "channelId": "UC1UjBItzzw42Wy9-6DTr_pA",
    "channelTitle": "보리차",
    "publishedAt": "2026-12-04T08:00:11Z",
-   "views": 296964,
+   "views": 304578,
    "thumbnail": "https://i.ytimg.com/vi/78epH5c7_44/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1929,7 +2269,7 @@
    "channelId": "UC3yiMwm9zwbPjcxMRXgAGyA",
    "channelTitle": "리리센둥이",
    "publishedAt": "2026-12-04T07:00:25Z",
-   "views": 1152756,
+   "views": 1220508,
    "thumbnail": "https://i.ytimg.com/vi/DHTmOqPc7Tc/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1939,7 +2279,7 @@
    "channelId": "UCCK_ZvQ7E_K4SCBNKLM2oRw",
    "channelTitle": "리센느지만괜찮아",
    "publishedAt": "2026-12-04T06:45:04Z",
-   "views": 206572,
+   "views": 238917,
    "thumbnail": "https://i.ytimg.com/vi/bPguTSt5INk/mqdefault.jpg",
    "listedAt": "2026-12-10T00:48:31Z"
   },
@@ -1949,7 +2289,7 @@
    "channelId": "UCg0WWzQpE6-dQ43smwUrMPg",
    "channelTitle": "IDOLCATCHUP",
    "publishedAt": "2026-12-04T06:00:20Z",
-   "views": 327400,
+   "views": 331810,
    "thumbnail": "https://i.ytimg.com/vi/n86QrVvRnxc/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
   },
@@ -1959,7 +2299,7 @@
    "channelId": "UCwfAo_TlmL0gQH9GV4AAS_Q",
    "channelTitle": "최애한컷",
    "publishedAt": "2026-12-04T06:00:17Z",
-   "views": 502681,
+   "views": 520439,
    "thumbnail": "https://i.ytimg.com/vi/Fyj_OD2-llQ/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1969,7 +2309,7 @@
    "channelId": "UCcrtLNm2esG9vrUtlbJmcBw",
    "channelTitle": "알럽셀럽",
    "publishedAt": "2026-12-04T04:50:41Z",
-   "views": 3572770,
+   "views": 3898488,
    "thumbnail": "https://i.ytimg.com/vi/-fFXeOuWTVQ/mqdefault.jpg",
    "listedAt": "2026-12-04T18:57:47Z"
   },
@@ -1979,7 +2319,7 @@
    "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
    "channelTitle": "짤잉 Zzal ing",
    "publishedAt": "2026-12-04T04:22:20Z",
-   "views": 323564,
+   "views": 326887,
    "thumbnail": "https://i.ytimg.com/vi/AfgMEeK0TqQ/mqdefault.jpg",
    "listedAt": "2026-12-06T18:40:56Z"
   },
@@ -1989,469 +2329,9 @@
    "channelId": "UCYF6yoMSyKwm8_99wfAqnbA",
    "channelTitle": "럽이슈",
    "publishedAt": "2026-12-04T04:11:29Z",
-   "views": 502598,
+   "views": 520315,
    "thumbnail": "https://i.ytimg.com/vi/cm53djTX5w4/mqdefault.jpg",
    "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "7NaxxS9oeaQ",
-   "title": "알고보니 눈치봤던 리센느 멤버",
-   "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
-   "channelTitle": "짤잉 Zzal ing",
-   "publishedAt": "2026-12-04T03:11:44Z",
-   "views": 209939,
-   "thumbnail": "https://i.ytimg.com/vi/7NaxxS9oeaQ/mqdefault.jpg",
-   "listedAt": "2026-12-07T23:46:22Z"
-  },
-  {
-   "id": "ZadiXgbzdtk",
-   "title": "리센느·카라·아이브 'Pretty Girl' 같은 구간 연도별 비교 TOP5 #리센느 #RESCENE #카라",
-   "channelId": "UCxr-XAp9w18J9beJPSZw6gg",
-   "channelTitle": "1분돌썰",
-   "publishedAt": "2026-12-04T03:02:44Z",
-   "views": 508908,
-   "thumbnail": "https://i.ytimg.com/vi/ZadiXgbzdtk/mqdefault.jpg",
-   "listedAt": "2026-12-07T23:46:22Z"
-  },
-  {
-   "id": "qgSZlBDrWog",
-   "title": "아 쫌 만지자! #리센느",
-   "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
-   "channelTitle": "리센느상사",
-   "publishedAt": "2026-12-04T03:00:05Z",
-   "views": 1179355,
-   "thumbnail": "https://i.ytimg.com/vi/qgSZlBDrWog/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "MXj1IctjNEY",
-   "title": "메이만 안된다고 ㅋㅋㅋ#리센느#메이#rescene",
-   "channelId": "UCotlTbxzgak9v4EYEcBtzlg",
-   "channelTitle": "스타최고",
-   "publishedAt": "2026-12-04T02:56:07Z",
-   "views": 634475,
-   "thumbnail": "https://i.ytimg.com/vi/MXj1IctjNEY/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "_ATBtRWilS8",
-   "title": "사투리 반말 허락에 리센느 원이 급공손 ㅋㅋ",
-   "channelId": "UCiy7Mb_b359DeNQMazHPaBw",
-   "channelTitle": "리브 바보 하지 마세요!",
-   "publishedAt": "2026-12-04T02:45:24Z",
-   "views": 467809,
-   "thumbnail": "https://i.ytimg.com/vi/_ATBtRWilS8/mqdefault.jpg",
-   "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "sQGoYJJuHMg",
-   "title": "JungKook, Today's No.1!! #jungkook #hearts2hearts #rescene",
-   "channelId": "UCHZzkHk_tSsDTvkzuSAWyEQ",
-   "channelTitle": "케이팝 트렌드 KPOP Trend",
-   "publishedAt": "2026-12-04T02:32:34Z",
-   "views": 267108,
-   "thumbnail": "https://i.ytimg.com/vi/sQGoYJJuHMg/mqdefault.jpg",
-   "listedAt": "2026-12-06T18:40:56Z"
-  },
-  {
-   "id": "i85-l5gSLOk",
-   "title": "광고주들이 리센느를 좋아하는 이유",
-   "channelId": "UChbx_oEkmwf4yFHt4y4yFpQ",
-   "channelTitle": "스타의 진심",
-   "publishedAt": "2026-12-04T01:43:23Z",
-   "views": 207382,
-   "thumbnail": "https://i.ytimg.com/vi/i85-l5gSLOk/mqdefault.jpg",
-   "listedAt": "2026-12-10T00:48:31Z"
-  },
-  {
-   "id": "S_4fuR_YCKY",
-   "title": "많이 다르네? 작년에 리센느가 보여준  공항모습!  AAA 가오슝 입국 vs 1년 전 인천공항 줄!  #리센느 #AAA #리센느공항",
-   "channelId": "UCmiG6R2scqDEic3UIIcZshg",
-   "channelTitle": "스타도슨트",
-   "publishedAt": "2026-12-04T00:49:55Z",
-   "views": 412700,
-   "thumbnail": "https://i.ytimg.com/vi/S_4fuR_YCKY/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "okOwdoZMqAo",
-   "title": "리센느 경호원의 세심한 배려, 의자부터 거울까지 챙겨주는 순간",
-   "channelId": "UCCuaMDIs01K16dh-1RpU8Mg",
-   "channelTitle": "Travel Blondie",
-   "publishedAt": "2026-12-04T00:41:10Z",
-   "views": 454951,
-   "thumbnail": "https://i.ytimg.com/vi/okOwdoZMqAo/mqdefault.jpg",
-   "listedAt": "2026-12-06T18:40:56Z"
-  },
-  {
-   "id": "-eg6ijPPceU",
-   "title": "시선 올킬시킨 안경쓴 원이??? 👓🩷   #리센느",
-   "channelId": "UCqUnzFlt5HjatxgMhgXuROA",
-   "channelTitle": "K홀릭",
-   "publishedAt": "2026-12-03T22:11:23Z",
-   "views": 368491,
-   "thumbnail": "https://i.ytimg.com/vi/-eg6ijPPceU/mqdefault.jpg",
-   "listedAt": "2026-12-06T18:40:56Z"
-  },
-  {
-   "id": "3RAxDJ-O4nk",
-   "title": "대만 AAA 경기장 밖에서 들리는 리센느 성량 실화임??",
-   "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
-   "channelTitle": "숏마니아",
-   "publishedAt": "2026-12-03T15:33:35Z",
-   "views": 318228,
-   "thumbnail": "https://i.ytimg.com/vi/3RAxDJ-O4nk/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "5xo-M4py554",
-   "title": "리센느 등장에 난리난 대만공항",
-   "channelId": "UCz_RHO0y3L8PzGK-pEfAxxg",
-   "channelTitle": "연예잇",
-   "publishedAt": "2026-12-03T14:23:09Z",
-   "views": 413675,
-   "thumbnail": "https://i.ytimg.com/vi/5xo-M4py554/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "bb79idhjz-k",
-   "title": "미나미의 완벽한 아재개그ㅋ #rescene #리센느 #미나미 #제나",
-   "channelId": "UCJvOaxjw7UneuMgGWAUmVcg",
-   "channelTitle": "프루스트",
-   "publishedAt": "2026-12-03T13:42:16Z",
-   "views": 249188,
-   "thumbnail": "https://i.ytimg.com/vi/bb79idhjz-k/mqdefault.jpg",
-   "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "S_PMMsX3ZRk",
-   "title": "결국 편집해버린 리센느 소속사",
-   "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
-   "channelTitle": "짤잉 Zzal ing",
-   "publishedAt": "2026-12-03T12:22:47Z",
-   "views": 311490,
-   "thumbnail": "https://i.ytimg.com/vi/S_PMMsX3ZRk/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "sISA-jQqVyk",
-   "title": "리센느 그 잡채",
-   "channelId": "UC0M6MPMH0dcxFUfEbk2x0Bw",
-   "channelTitle": "리센느룽",
-   "publishedAt": "2026-12-03T12:15:38Z",
-   "views": 363432,
-   "thumbnail": "https://i.ytimg.com/vi/sISA-jQqVyk/mqdefault.jpg",
-   "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "PzC0G-_R554",
-   "title": "다이어리 판매량 1등과 꼴찌\r#안원잘부 #리센느 #원이 #리브 #미나미 #메이 #제나#shorts #프리티걸 #러브어택 #데자부",
-   "channelId": "UCvsG-978Xr9SuRdvVL5Rv8g",
-   "channelTitle": "뮤드숏",
-   "publishedAt": "2026-12-03T12:12:47Z",
-   "views": 449626,
-   "thumbnail": "https://i.ytimg.com/vi/PzC0G-_R554/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "GYtcGqpaqmQ",
-   "title": "핫걸 포즈 했다가 혼나는 메이",
-   "channelId": "UC-C8Repp9DykQq0qpe3BOVQ",
-   "channelTitle": "꾸센느",
-   "publishedAt": "2026-12-03T12:00:17Z",
-   "views": 718727,
-   "thumbnail": "https://i.ytimg.com/vi/GYtcGqpaqmQ/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "1Pv71n2RBaU",
-   "title": "다이어리 판매량 꼴등도 발표함ㅋㅋ #리센느",
-   "channelId": "UCG_h_nY4hlnOEaWcXOmur1w",
-   "channelTitle": "리센느좋아",
-   "publishedAt": "2026-12-03T11:51:23Z",
-   "views": 557655,
-   "thumbnail": "https://i.ytimg.com/vi/1Pv71n2RBaU/mqdefault.jpg",
-   "listedAt": "2026-12-07T23:46:22Z"
-  },
-  {
-   "id": "x0TDhCtgtgM",
-   "title": "괜히 혼자 찔린 메이 ㅋㅋ #RESCENE #리센느",
-   "channelId": "UCZJ-pp4DEcdTAj2VrsOooJw",
-   "channelTitle": "리센느어택",
-   "publishedAt": "2026-12-03T11:45:36Z",
-   "views": 277165,
-   "thumbnail": "https://i.ytimg.com/vi/x0TDhCtgtgM/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "AaslM3QmvVA",
-   "title": "리센느 앞에서 프리티걸을 못 맞히면 생기는 일 ㅋㅋ",
-   "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
-   "channelTitle": "아이돌zip",
-   "publishedAt": "2026-12-03T11:25:37Z",
-   "views": 689991,
-   "thumbnail": "https://i.ytimg.com/vi/AaslM3QmvVA/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "f6yKhieRBRk",
-   "title": "안원잘부 다이어리 판매량 1등은?! #리센느",
-   "channelId": "UCG_h_nY4hlnOEaWcXOmur1w",
-   "channelTitle": "리센느좋아",
-   "publishedAt": "2026-12-03T11:03:58Z",
-   "views": 291035,
-   "thumbnail": "https://i.ytimg.com/vi/f6yKhieRBRk/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "1vIi3wvtELY",
-   "title": "리센느 원이, 리센느 제나, 리센느 미나미? | 2026년 12월 신인 아이돌 개인 브랜드평판 TOP 10 👑",
-   "channelId": "UCTeQLxK_gg6S10VifKcPtNg",
-   "channelTitle": "그래프 인사이드",
-   "publishedAt": "2026-12-03T10:53:15Z",
-   "views": 370100,
-   "thumbnail": "https://i.ytimg.com/vi/1vIi3wvtELY/mqdefault.jpg",
-   "listedAt": "2026-12-06T18:40:56Z"
-  },
-  {
-   "id": "DQRBfcJLyis",
-   "title": "리센느, 아일릿, 코르티스? | 2026년 12월 신인 아이돌그룹 브랜드평판 TOP 10 👑",
-   "channelId": "UCTeQLxK_gg6S10VifKcPtNg",
-   "channelTitle": "그래프 인사이드",
-   "publishedAt": "2026-12-03T10:53:00Z",
-   "views": 257515,
-   "thumbnail": "https://i.ytimg.com/vi/DQRBfcJLyis/mqdefault.jpg",
-   "listedAt": "2026-12-06T18:40:56Z"
-  },
-  {
-   "id": "FaZfyiIsO2E",
-   "title": "비상 걸렸다는 리센느 멤버",
-   "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
-   "channelTitle": "짤잉 Zzal ing",
-   "publishedAt": "2026-12-03T10:45:37Z",
-   "views": 304953,
-   "thumbnail": "https://i.ytimg.com/vi/FaZfyiIsO2E/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "pEMyXWfJMOo",
-   "title": "제나 NEON 1초 공개 #리센느",
-   "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
-   "channelTitle": "리센느상사",
-   "publishedAt": "2026-12-03T10:40:22Z",
-   "views": 302537,
-   "thumbnail": "https://i.ytimg.com/vi/pEMyXWfJMOo/mqdefault.jpg",
-   "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "GMmBI7IgA1k",
-   "title": "논란 중인 리센느 With 앵콜 라이브?",
-   "channelId": "UCSU1BEkM9ISseDY1FkNyKHw",
-   "channelTitle": "빠둠뮤직",
-   "publishedAt": "2026-12-03T10:34:28Z",
-   "views": 339545,
-   "thumbnail": "https://i.ytimg.com/vi/GMmBI7IgA1k/mqdefault.jpg",
-   "listedAt": "2026-12-06T18:40:56Z"
-  },
-  {
-   "id": "C-j2bG4Yr88",
-   "title": "잼민이가 귀여워하는 잼민이 #리센느 #rescene #메이 #제나",
-   "channelId": "UCEHbUfm9J4NO7LPKcdn2B7w",
-   "channelTitle": "극성리마인",
-   "publishedAt": "2026-12-03T10:15:14Z",
-   "views": 399039,
-   "thumbnail": "https://i.ytimg.com/vi/C-j2bG4Yr88/mqdefault.jpg",
-   "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "X34skmUnMZ0",
-   "title": "대만 현지 뉴스가 생중계까지 켠 리센느 클라스ㄷㄷㄷ",
-   "channelId": "UCovqdc2ybPHOWbMMypVUB5Q",
-   "channelTitle": "숏마니아",
-   "publishedAt": "2026-12-03T09:58:26Z",
-   "views": 402665,
-   "thumbnail": "https://i.ytimg.com/vi/X34skmUnMZ0/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "BJvFdOlS5Cg",
-   "title": "리센느가 유희관을 다급하게 막은 이유  #리센느 #RESCENE #원이 #리브 #미나미 #메이 #제나",
-   "channelId": "UC7FgXSb-D0byDjXKiMOlatQ",
-   "channelTitle": "도레미미",
-   "publishedAt": "2026-12-03T09:31:53Z",
-   "views": 1099013,
-   "thumbnail": "https://i.ytimg.com/vi/BJvFdOlS5Cg/mqdefault.jpg",
-   "listedAt": "2026-12-06T18:40:56Z"
-  },
-  {
-   "id": "32EIvZJHCBs",
-   "title": "남의 파트도 자기 파트처럼 부르는 리센느 원래 파트 vs 파트 체인지",
-   "channelId": "UCYp0A6uGgHKHEJwfA_C-WNA",
-   "channelTitle": "춤대춤",
-   "publishedAt": "2026-12-03T09:00:35Z",
-   "views": 572677,
-   "thumbnail": "https://i.ytimg.com/vi/32EIvZJHCBs/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "Y6h-Fw1-Jvs",
-   "title": "[리센느] 노스보다 더 눈에 띈 원이의 국산안경 #리센느#원이#미나미#리브#제나#메이#pulse#with#AAA2026#リセンヌ#KPOP#원이안경",
-   "channelId": "UCvAOMFrTckyQH4OyrCKUsyg",
-   "channelTitle": "이모최애",
-   "publishedAt": "2026-12-03T08:55:01Z",
-   "views": 923218,
-   "thumbnail": "https://i.ytimg.com/vi/Y6h-Fw1-Jvs/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "4Ldam_klmr0",
-   "title": "냠냠",
-   "channelId": "UCtKtCiaWRz-d3EZn2xd1mdA",
-   "channelTitle": "RESCENE",
-   "publishedAt": "2026-12-03T08:00:20Z",
-   "views": 344540,
-   "thumbnail": "https://i.ytimg.com/vi/4Ldam_klmr0/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "vMVRos4jGcg",
-   "title": "눈치 하나는 기가 막히다는 리센느 원이 #원이 #미나미 #제나 #리브 #메이 #rescene #안원잘부",
-   "channelId": "UCg0WWzQpE6-dQ43smwUrMPg",
-   "channelTitle": "IDOLCATCHUP",
-   "publishedAt": "2026-12-03T07:00:16Z",
-   "views": 1319496,
-   "thumbnail": "https://i.ytimg.com/vi/vMVRos4jGcg/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "5na6KZfLQWw",
-   "title": "리센느 리브 스태프부터 챙기는 인성 클라스#리센느 #리브 #진경은 #안원잘부",
-   "channelId": "UCZUGjpRkk_IKUfhSDhtyRag",
-   "channelTitle": "MOAday",
-   "publishedAt": "2026-12-03T06:24:27Z",
-   "views": 220604,
-   "thumbnail": "https://i.ytimg.com/vi/5na6KZfLQWw/mqdefault.jpg",
-   "listedAt": "2026-12-06T18:40:56Z"
-  },
-  {
-   "id": "mMMtRpicVRY",
-   "title": "2026 AAA 출국하는 리센느 노스페이스 협찬 들어왔나?",
-   "channelId": "UCIlib6Pw8ewV80lB3T7XxuA",
-   "channelTitle": "아이돌zip",
-   "publishedAt": "2026-12-03T05:37:09Z",
-   "views": 207007,
-   "thumbnail": "https://i.ytimg.com/vi/mMMtRpicVRY/mqdefault.jpg",
-   "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "lpe2UQrtCE8",
-   "title": "Hearts2Hearts, Today's No.1!! #hearts2hearts #rescene #illit",
-   "channelId": "UCHZzkHk_tSsDTvkzuSAWyEQ",
-   "channelTitle": "케이팝 트렌드 KPOP Trend",
-   "publishedAt": "2026-12-03T04:36:03Z",
-   "views": 269477,
-   "thumbnail": "https://i.ytimg.com/vi/lpe2UQrtCE8/mqdefault.jpg",
-   "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "olzISqNXbes",
-   "title": "알바 경력이 의심되는 리센느 멤버",
-   "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
-   "channelTitle": "짤잉 Zzal ing",
-   "publishedAt": "2026-12-03T04:07:19Z",
-   "views": 678642,
-   "thumbnail": "https://i.ytimg.com/vi/olzISqNXbes/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "Y7y9nT0evfM",
-   "title": "제나 진짜 삐졌는데 원이 반응 ㄷㄷㄷ#리센느#제나#원이",
-   "channelId": "UCotlTbxzgak9v4EYEcBtzlg",
-   "channelTitle": "스타최고",
-   "publishedAt": "2026-12-03T04:00:12Z",
-   "views": 758736,
-   "thumbnail": "https://i.ytimg.com/vi/Y7y9nT0evfM/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "e1rn7xrmDFQ",
-   "title": "리센느 난리난 AAA 출국길 위험해요 ㅜㅜ #리센느 #aaa #원이 #미나미 #리브 #메이 #제나",
-   "channelId": "UC1G-XhB4lxHGZTIt5Fikf7A",
-   "channelTitle": "이망인 reBirth : 이성인",
-   "publishedAt": "2026-12-03T03:50:47Z",
-   "views": 651450,
-   "thumbnail": "https://i.ytimg.com/vi/e1rn7xrmDFQ/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "b8fyFp7bkys",
-   "title": "리센느 찍으러갔다가 머리 다 뜯긴 기자님",
-   "channelId": "UC3mec2SJzu4NMWZepfpTzpg",
-   "channelTitle": "돌픽갤러리",
-   "publishedAt": "2026-12-03T03:38:06Z",
-   "views": 1061164,
-   "thumbnail": "https://i.ytimg.com/vi/b8fyFp7bkys/mqdefault.jpg",
-   "listedAt": "2026-12-03T12:30:39Z"
-  },
-  {
-   "id": "l28dd5_4q-A",
-   "title": "오히려 다른 게 들통난 리센느 사실",
-   "channelId": "UCMilw9TMHP-zAoWBiuYZvug",
-   "channelTitle": "짤잉 Zzal ing",
-   "publishedAt": "2026-12-03T03:01:58Z",
-   "views": 341885,
-   "thumbnail": "https://i.ytimg.com/vi/l28dd5_4q-A/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
-  },
-  {
-   "id": "j_tuqghjVSs",
-   "title": "[리센느] 본체 눈앞에서 연습생 흑역사 박제한 막내",
-   "channelId": "UCCK_ZvQ7E_K4SCBNKLM2oRw",
-   "channelTitle": "리센느지만괜찮아",
-   "publishedAt": "2026-12-03T03:00:17Z",
-   "views": 215136,
-   "thumbnail": "https://i.ytimg.com/vi/j_tuqghjVSs/mqdefault.jpg",
-   "listedAt": "2026-12-10T00:48:31Z"
-  },
-  {
-   "id": "PoowmmvIxl8",
-   "title": "갑자기 심각해진 원이 #리센느",
-   "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
-   "channelTitle": "리센느상사",
-   "publishedAt": "2026-12-03T03:00:08Z",
-   "views": 273268,
-   "thumbnail": "https://i.ytimg.com/vi/PoowmmvIxl8/mqdefault.jpg",
-   "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "eZm4Vt6Mpok",
-   "title": "리브를 소리 지르게 만드는 제나 #리센느",
-   "channelId": "UCcIxVD__q-WCboXOztNWaWQ",
-   "channelTitle": "리센느상사",
-   "publishedAt": "2026-12-03T03:00:06Z",
-   "views": 506594,
-   "thumbnail": "https://i.ytimg.com/vi/eZm4Vt6Mpok/mqdefault.jpg",
-   "listedAt": "2026-12-05T18:44:30Z"
-  },
-  {
-   "id": "Yj7u2Alr5lM",
-   "title": "상무님 앞 사회생활 만렙 리센느 최후 ㅋㅋ",
-   "channelId": "UCvKHdFBJoUQ-Am4LiLJIIfg",
-   "channelTitle": "봉덕각시",
-   "publishedAt": "2026-12-03T02:45:34Z",
-   "views": 202335,
-   "thumbnail": "https://i.ytimg.com/vi/Yj7u2Alr5lM/mqdefault.jpg",
-   "listedAt": "2026-12-10T00:48:31Z"
-  },
-  {
-   "id": "eiEXF4mGO48",
-   "title": "26년 결산 1위 원이채널, 올해 수익은 얼마? #리센느 #원이 #안원잘부",
-   "channelId": "UCmiG6R2scqDEic3UIIcZshg",
-   "channelTitle": "스타도슨트",
-   "publishedAt": "2026-12-03T02:30:00Z",
-   "views": 761291,
-   "thumbnail": "https://i.ytimg.com/vi/eiEXF4mGO48/mqdefault.jpg",
-   "listedAt": "2026-12-04T18:57:47Z"
   }
  ]
 }
